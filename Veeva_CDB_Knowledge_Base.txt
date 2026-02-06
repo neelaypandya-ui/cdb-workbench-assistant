@@ -1,0 +1,3993 @@
+================================================================================
+=== PAGE: Navigating CDB Workbench ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/navigation/
+
+OVERVIEW
+--------
+CDB Workbench is Veeva's data cleaning and reporting solution. It serves as the cleaning and reporting interface (application) for CDB. Users can easily create data listings and query execution data. Tasks are typically performed by Lead Data Managers and Data Managers.
+
+NOTE: Clinical DataBase (CDB) is only available to CDB license holders. Contact your Veeva Services representative for details.
+
+ACCESSING VEEVA CDB
+--------------------
+Users access CDB by logging into their Clinical Data vault and clicking the Workbench tab in the primary navigation bar. The application opens to the Studies page.
+
+STUDIES
+-------
+The Studies page displays studies configured for CDB use. By default, it shows active studies with an option to click "Inactive" to view formerly archived studies. The page includes a "Last Listing Visited" link for convenience, allowing quick navigation to the most recently accessed listing.
+
+SEARCH FOR STUDY
+-----------------
+Users can search for specific studies by entering the study name in a search bar. The system searches as you type and offers a "Clear" button to remove search terms. Clicking on a study opens it.
+
+BREADCRUMB MENU
+----------------
+Once a study is selected, a breadcrumb menu appears allowing users to navigate backward through the application. Clicking the study name in the breadcrumb opens the Dashboard page.
+
+NAVIGATION DRAWER
+------------------
+The navigation drawer allows switching between Studies, Listings, and Queries pages.
+
+NOTE: Listings and Queries menu options are only enabled after you select a Study from the Studies page.
+
+LISTINGS
+--------
+The Listings page has two sub-pages:
+- Public Listings: Shows all accessible listings including Core Listings and custom listings
+- Private Listings: Shows private custom listings created by the user
+
+Users click a listing's title to open it.
+
+LISTING HEADER
+---------------
+The listing header displays the Category and Associated Forms. The Category is defined on listing creation, and the system generates the list of Associated Forms based on the Forms referenced in the Clinical Query Language (CQL) query's in the FROM clause.
+
+DATA SHEET
+-----------
+Each listing shows results of a Clinical Query Language (CQL) query or set of queries displayed in the Data Sheet. Users may need to scroll horizontally to view all data.
+
+OPENING THE CQL EDITOR
+------------------------
+From a Core Listing, users select "CQL Editor" from the Actions menu. The editor opens at the bottom of the page with a "Close" button marked with an "X".
+
+QUERIES
+-------
+Users access queries after selecting a study. The Queries page defaults to showing Outstanding queries (Opened, Answered, or Reopened statuses). A "Closed" option displays closed queries.
+
+SORTING LISTING PAGES IN WORKBENCH
+------------------------------------
+The following steps apply to sorting the Studies, Queries, and Listings pages:
+
+1. Locate the desired column
+2. Hover over the column header to reveal the Filter icon
+3. Click the Filter icon to open the Sort menu
+4. Select either Ascending (A to Z) or Descending (Z-A)
+5. Click OK
+
+NOTE: Workbench does not save your sort order once you navigate away from the page.
+
+RETURNING TO OTHER CLINICAL DATA APPLICATIONS
+-----------------------------------------------
+Users can return to Veeva EDC and Veeva Coder using the Application Switcher. Selecting "EDC" returns users to the default tab (typically the Review tab) in EDC.
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Search & Favorite Listings ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/search-and-favorite/
+
+OVERVIEW
+--------
+CDB/Clinical Reporting allows you to search and favorite listings for convenient navigation. Users can locate specific listings and save them as favorites accessible through the Favorites menu.
+
+SEARCH FOR A LISTING
+---------------------
+Users can search using the Title, Category, Objective, Description, and Source columns with a "contains" search function.
+
+Steps to Search:
+1. Navigate to your Study in Workbench
+2. In the top navigation bar, click Search (search button icon)
+3. By default, searches across all object types; select/clear checkboxes in the Type dropdown to specify which objects to search
+4. Select the Column to search (default is Title)
+5. Enter Search Text
+6. Click Search or press Enter
+7. Click the listing's Title in the Results section to open it
+
+Listing Type Icons in Search Results:
+- playlist_add_check icon = Review Listings
+- (standard icon) = Core Listings
+- public icon = Public Listings
+- lock_outline icon = Private Listings
+- (deviation icon) = Protocol Deviation Listings
+
+Users can click Close to close the Search panel.
+
+FAVORITE LISTINGS
+------------------
+
+To Mark a Listing as Favorite:
+1. Navigate to the desired listing
+2. Click "Add to Favorites" button
+3. Access it later from the Favorites menu
+
+To Remove from Favorites:
+- Click "Remove from Favorites" button on the listing, OR
+- Click "Remove" in the Favorites menu
+
+To Access Favorites:
+- Click the Favorites menu icon in the top navigation bar after selecting a Study
+- Click the linked Object Name to open the listing
+- Filter the list of objects by type
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Listings Overview ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/listings-overview/
+
+OVERVIEW
+--------
+Listings enable users to review study data from different perspectives, utilizing customization, sorting, and filtering options.
+
+The Listings page provides access through four main categories: Review, Core, Public, and Private. These contain system-generated listings, Custom Listings, and Review Listings.
+
+SYSTEM-GENERATED LISTING TYPES
+--------------------------------
+System-generated listings consist of the following:
+- Core Listings
+- System Listings
+- Query Listings
+
+CORE LISTINGS
+--------------
+Core listings are ready-made templates for each form in a study, automatically created by CDB during data import. Modification permissions belong to Super Users, Vault Owners, and others with custom permissions at the vault-level. Configuration options include defining header columns and core defaults, configured in the Configurations section.
+
+SYSTEM LISTINGS
+----------------
+System listings are automatically created by CDB for raw-type export packages. These listings only expose contextual study information, without any collected data. Access is via Export > Definitions.
+
+QUERY LISTINGS
+---------------
+Query listings provide a central location for all queries in a study, both manual and system queries. By default, it includes query listings for each Source in your study. Query listings are generated per data source with labels.
+
+IMPORTANT: Query listings cannot be saved as public or private.
+
+Three categories of query listings exist:
+- Closed Queries: Lists all queries in the Closed status
+- Outstanding Queries: Lists all queries in the Open or Answered statuses
+- Query Messages: Lists all queries from the data source in your Study. Includes all comments and the status
+
+CUSTOM LISTINGS
+----------------
+Custom listings are user-defined listings that display data based on your preferences. These listings can be public or private. Users can view saved public listings from other users in the study. Once you mark a listing as private you're the only one that can view it.
+
+REFERENCE OBJECTS
+------------------
+Reference objects are specialized datasets ingested into CDB for cleaning and exporting purposes. A reference object can have up to four (4) keys. Some CQL limitations apply when working with reference objects. Reference objects relate to clinical data through their keys.
+
+RESTRICTED DATA
+----------------
+CDB only displays restricted or blinded data to users with the Restricted Data Access permission. This permission is granted by default to the standard CDMS Lead Data Manager study role. Users without this permission (blinded users) will not see restricted Items in listings.
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Using Listings ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/listings/
+
+OVERVIEW
+--------
+Data listings show the results of CQL (Clinical Query Language) queries in CDB. Users can view source data, review statuses, queries, and context for each data point. The system automatically creates a Core Listing for each Form in a Study, with options to create custom listings by modifying CQL statements.
+
+IMPORTANT: CDB only displays restricted (blinded) data to users with the Restricted Data Access permission (typically lead data managers).
+
+NOTE: Clinical DataBase (CDB) is only available to CDB license holders. Contact your Veeva Services representative for details.
+
+TYPES OF LISTINGS
+------------------
+Four listing types exist:
+
+1. Core listings - Automatically created during data import; one per Form in the Study
+2. Custom listings - Use custom CQL to display data customized by users
+3. Export listings - Created when adding listings to Export Definitions; System Listings expose contextual study information without collected data. Accessible from Export > Definitions only.
+4. Review listings - Used to review incoming data and create known discrepancies
+
+ACCESSING LISTINGS
+-------------------
+Users select a Study from the Studies page, then access Listings via the Navigation Drawer or Study menu.
+
+Four listing groups organize results (displayed as tabs):
+- playlist_add_check icon - Review: Custom review-enabled listings for reviewing incoming data
+- Core: Automatically created for each Form as data is imported
+- public icon - Public: Custom, non-review listings that user has permission to view (includes own and others' public listings)
+- lock_outline icon - Private: Custom listings created and marked private by the user
+
+To open a listing: Click the listing Title.
+
+Last Listing Visited: A convenience link appears in Clinical Reporting for quick navigation to the most recently accessed listing.
+
+SORT & FILTER THE LISTINGS PAGE
+---------------------------------
+Sortable and filterable columns include:
+- Title
+- Category
+- Objective
+- Created On
+- Created By
+- Modified On
+- Modified By
+- Current Status (TST environments only)
+- Modified In (TST environments only)
+
+How to Sort the Listings Page:
+1. Navigate to the Listings page
+2. Locate the desired column
+3. Hover over the column to show the Sort & Filter button
+4. Click the Sort & Filter icon (filter_list)
+5. Expand "Sort by"
+6. Select Ascending or Descending
+
+How to Filter the Listings Page:
+1. Navigate to the Listings page
+2. Locate the desired column
+3. Hover over the column to show the Sort & Filter button
+4. Click the Sort & Filter icon (filter_list)
+5. Expand "Condition"
+6. Select an Operator (uses CQL comparison operators)
+7. Enter a Value (static values only; dates must use YYYY-MM-DD format or calendar picker)
+8. Optional: Click Compare to filter by column comparison
+9. Click OK
+
+How to Reset a Filter:
+- Open the Sort & Filter menu and click Clear
+
+HIDE LISTING COLUMNS
+----------------------
+Hidden columns display as orange dotted lines (one line per hidden set).
+
+To hide a column:
+1. Navigate to the listing
+2. Hover over the Column Header to show the Sort & Filter menu
+3. Click "Hide Column"
+
+To restore hidden columns:
+- Click "Unhide Columns" to reveal all hidden columns
+
+VIEWING LISTINGS
+-----------------
+
+Listing Header:
+The header displays:
+- Category
+- Objective
+- Associated Forms
+- Last modified date
+
+Additional date information shown:
+- "Last Applied Configuration on [Date]" - For configured core listings
+- "Review Listing last refreshed on [Date]" - For review listings
+- "Last reviewed on [Date]" - For review listings
+- "Last deployed on [Date]" - For custom listings
+- "Configured" pill indicator - Indicates customized columns for configured core listings
+
+Expand & Collapse the Grid:
+- Click "Expand Grid" to hide the header for more grid visibility
+- Click "Collapse Grid" to restore the header
+
+DATASHEET
+----------
+
+Column Resizing:
+1. Hover over the line between columns
+2. Click and drag to resize
+
+Pagination:
+- The system displays up to 100 rows per page
+- Use Arrow buttons to navigate between pages
+- Enter a Page Number and press Enter to navigate directly to a specific page
+- A listing can show a maximum of 1000 rows in the Workbench UI
+- If the CQL statement returns more than 1000 result rows, the pagination menu shows "1000+"
+- Filters can reduce the number of rows displayed, potentially revealing additional rows within the 1000 limit
+- CSV downloads include all records without filters applied
+
+Sorting Results:
+- Use the Sort & Filter menu on individual columns
+- Or edit the CQL statement with an ORDER BY clause
+
+HIGHLIGHTING
+-------------
+Workbench highlights cells/rows when:
+- Event Date has an open or answered query
+- Event is marked as "Did Not Occur"
+- Form is marked as "Intentionally Left Blank"
+- Item is marked as "Intentionally Left Blank"
+- Item has an open or answered query
+
+Hovering over a highlighted cell reveals the reason for missing data.
+
+CELL DETAILS PANEL
+--------------------
+Clicking a datasheet cell opens this panel. Click again to close.
+
+Information displayed:
+- Subject ID (@HDR.Subject.Name)
+- Event & Event Date (@HDR.Event.Name, @HDR.Event.Date)
+- Item Name (EDC.Item)
+
+Review statuses shown (highlighted when complete/applied):
+- SDV
+- DMR
+- Signed
+- Frozen
+- Locked
+
+Navigation: Click the Form Identifier link to view the query in the EDC Review tab.
+
+NOTE: Workbench doesn't show a link to open the Event if the query is against an Event Date for an Event (Visit) that is only captured by a third party system.
+
+PIN COLUMNS
+-------------
+Default: The Review column is always pinned.
+
+To pin columns:
+1. Click the push_pin "Columns" button
+2. Select the Number of columns to pin (counting from the leftmost column as 1)
+3. Click outside the menu to close
+
+Indicator: A bold border appears on the right side of the rightmost pinned column.
+
+Persistence: Pin settings are retained across sessions and are user-specific.
+
+Reset condition: If the CQL projection is modified, pinned columns reset to "1".
+
+VIEW CQL (WITHOUT OPENING THE LISTING)
+-----------------------------------------
+1. Navigate to the Listings page
+2. Hover over the listing Title to show the Listing menu
+3. Select "View CQL"
+4. The CQL Statement dialog displays
+5. Click "Close" when finished
+
+USING THE CQL EDITOR
+----------------------
+Default CQL statement applied to listings:
+    select @HDR, * from EDC.Adverse_Events
+    where @Form.Status = 'submitted__v' or @HDR.Event.Status IN ('did_not_occur__v')
+
+Panel controls:
+- Drag the orange top edge to resize the panel
+- Click "Pop Out" icon to open in a separate window
+
+To Edit CQL:
+1. Navigate to the Listing within a Study
+2. From the Actions menu, select "CQL Editor"
+3. Make changes per CQL Reference syntax guidelines
+4. Click "Apply" (errors display in a banner above the Query field; resolve and reapply)
+5. Optional: Click "Reset" to return to the saved statement
+6. Click "Close" (X) to close the editor
+
+NOTE: Users can save results as a custom data listing for future access and sharing.
+
+DOWNLOAD A LISTING DEFINITION
+-------------------------------
+File format: Text (.txt)
+File naming convention: "Vault ID-Study ID <Listing Name> Definition datetime.txt"
+
+Steps:
+1. Open the Listing
+2. From the Listing menu, select "Download Definition"
+3. Save the file and open in a preferred text editor
+
+EXPORT LISTING DATA TO CSV
+----------------------------
+CSV exports include all data shown in the listing per the current CQL statement.
+
+Steps:
+1. Open the listing
+2. From the Listing menu, select "Generate CSV"
+3. Workbench creates a job; a notification with a download link appears in the bottom-left corner
+4. Click the link to download
+
+NOTE: Once any user generates a CSV for a public listing, Workbench shows a download link for that CSV in the Latest Download column of the Listings page. Click the Download icon in the Latest Download column to access it.
+
+FORM CHANGE LOG
+----------------
+Purpose: Review historical changes to the forms referenced in a listing.
+
+Steps:
+1. Navigate to the Listing
+2. From the Listing menu, select "Form Change Log"
+3. Workbench creates a log file; a notification with a download link appears in the bottom-left corner
+4. Click the link to download
+
+DATA LISTING CATEGORIES
+-------------------------
+Core Listings receive automatic categorization. Custom listings receive user-assigned categories.
+
+RESTRICTED DATA ACCESS DETAILS
+--------------------------------
+CDB only displays restricted (blinded) data to users with the Restricted Data Access permission (typically lead data managers).
+
+Default role: CDMS Lead Data Manager (grants Restricted Data Access)
+
+Blinded user restrictions - Workbench doesn't display:
+- Restricted Items
+- Derived columns
+- Restricted Form Core Listings
+- @HDR/@Form/@ItemGroup restricted info
+- Restricted Source data
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Sort & Filter Listing Data ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/sort-filter-listing-data/
+
+OVERVIEW
+--------
+Users can organize listing data through sorting and filtering without using the CQL Editor. The system automatically updates the underlying CQL statement as changes are made, enabling users to quickly and easily create the view they need.
+
+HOW TO SORT A LISTING
+-----------------------
+Steps:
+1. Locate the target column in the datasheet
+2. Hover over the Column Header to reveal the Filter icon
+3. Click the Filter icon to open the Sort & Filter menu
+4. Under "Sort by," select either Ascending (A to Z) or Descending (Z-A)
+5. Click OK to apply the sort - Workbench sorts by column values
+6. Optionally save the listing to preserve the sort order
+
+KNOWN LIMITATION: In the current release, you can't sort by any columns within a repeating Item Group.
+
+The system displays ascending or descending sort icons in column headers after sorting is applied. Sorting through this menu automatically replaces the ORDER BY clause in the CQL statement.
+
+RESET SORT ORDER
+-----------------
+Users can remove sorting by opening the Sort & Filter menu and selecting Reset.
+
+HOW TO FILTER A LISTING
+-------------------------
+Steps:
+1. Locate the target column to filter in the datasheet
+2. Hover over the Column Header to show the Filter icon
+3. Click the Filter icon to open the Sort & Filter menu
+4. Under "Condition," select an Operator
+5. If required, enter a Value to compare against
+6. Optional: Click the "Compare" button to select available columns for comparison filtering
+7. Click OK
+
+CQL STATEMENT BEHAVIOR
+------------------------
+- Single-sort application automatically replaces the ORDER BY clause in the CQL statement
+- Conditional filters are ADDED to the existing WHERE clause (they do not replace it)
+- To completely replace the WHERE clause, users must edit the CQL statement directly
+- Workbench treats all data as strings for filtering via the Sort & Filter menu in the current release
+
+DATE FILTERING SPECIFICS
+--------------------------
+- Equals operator: Requires YYYY-mm-dd format (example: 2020-04-24)
+- Like operator: Works with YYYY, mm, and dd components but does NOT support spelled or abbreviated months (e.g., "%Nov%" is NOT allowed)
+- For mixed-unit columns, use the CQL Editor for more sophisticated filtering
+
+COMPARE FEATURE
+----------------
+After selecting an Operator, users can click the "Compare" button to select from available columns for comparison-based filtering instead of entering a static value.
+
+RESET FILTER
+--------------
+Users can remove filters by opening the Sort & Filter menu and selecting Reset.
+
+Reset behavior differs based on filter source:
+- If only the Sort & Filter menu was used: Reset removes all filters from that column
+- If both the Sort & Filter menu and CQL Editor were used: Reset reverts to the last saved CQL statement's WHERE clause
+
+RESET ALL SORTS AND FILTERS
+-----------------------------
+A Reset button in the toolbar allows users to restore the listing to its last saved state across ALL columns simultaneously.
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Performing Actions on Listings ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/actions-listings/
+
+OVERVIEW
+--------
+This page describes how to execute various actions on data listings within Veeva Clinical Data's CDB (Clinical DataBase) system, including query management, observations, and protocol deviations.
+
+PREREQUISITES & PERMISSIONS
+-----------------------------
+
+Standard Study Roles (Automatic Access):
+- CDMS Lead Data Manager
+- CDMS Data Manager
+
+Required Functional Permissions (for Custom Study Roles):
+
+| Permission                   | Description                                                                                           |
+|------------------------------|-------------------------------------------------------------------------------------------------------|
+| Workbench Tab                | Ability to access and use the Data Workbench application, via the Workbench tab                       |
+| API Access                   | Ability to access and use the Vault EDC API. (This permission is also required to use CDB.)           |
+| Open Query                   | Ability to create new (open) queries and comment on queries without moving them into the Answered status |
+| Close Query                  | Ability to close queries                                                                              |
+| Answer 3rd Party Queries     | Ability to answer queries on third party data items in Workbench                                       |
+| View All CDB Query Listings  | Ability to view all query listings                                                                     |
+| View All Listings            | Ability to view all listings                                                                           |
+| Create Observation           | Ability to create new observations                                                                     |
+| View Observation             | Ability to view observations                                                                           |
+| Close Observation            | Ability to close observations                                                                          |
+| Reply Observation            | Ability to reply to observations and set their status as pending and/or open                           |
+
+Additional Requirements:
+- CDB Data Provider role requires access assigned to listings by Source from Admin > Users, in order to answer non-EDC queries
+- Restricted data access requires the "Restricted Data Access" permission
+
+----------------------------------------------------------------------
+QUERY ACTIONS
+----------------------------------------------------------------------
+
+QUICK QUERIES
+--------------
+A quick query is a standardized message that can be used by data managers when creating queries. Quick queries simplify the querying process by offering a streamlined option to confirm data values as entered while still allowing for custom messages. Quick queries support both individual and batch manual query creation and automated creation with CDB Checks.
+
+Types:
+- Confirm Value
+- Listing-Defined (custom per item)
+
+ELIGIBLE QUERY ITEMS
+----------------------
+Eligible for queries:
+- EDC Event Dates
+- EDC Form Items
+- Non-EDC Form Items
+
+Ineligible: You can't create, respond to, or close queries on locked form Items or Event Dates.
+
+Multivariate References: When performing query actions, you can select any cell that references a single Event Date or Form Item, including those that are part of a univariate function (for example, date format, union, and subquery).
+
+OPENING A QUERY - Single Query
+--------------------------------
+Steps:
+1. Navigate to the listing
+2. Click the Cell where the query is needed
+3. Click Create Query in the Cell Details panel
+4. Choose Query Type: Custom, Confirm Value, or Listing Defined
+5. For Custom: enter message in the text field
+6. For Confirm Value/Listing Defined: leave unchanged or edit the text
+7. Optional: Select Column in the "Insert column data" dropdown to add a token
+8. Click Save
+
+OPENING A QUERY - Batch Action
+---------------------------------
+Batch Limit: Up to 100 queries simultaneously.
+
+Steps:
+1. Navigate to the listing
+2. Select Checkboxes for the desired rows
+3. Optional: Select the Select All checkbox for the current page
+4. Click the Queries dropdown, select Create
+5. From the Create Query on dropdown, select the column
+6. Choose Query Type: Custom, Confirm Value, or Listing Defined
+7. For Custom: enter message
+8. For Confirm Value/Listing Defined: leave or edit the text
+9. Optional: Select Column to insert a token
+10. Click Submit
+
+RESPONDING TO A QUERY
+-----------------------
+Steps:
+1. Navigate to the listing
+2. Click the Cell containing the query
+3. Click Answer Query
+4. Enter message
+5. Click Save
+
+Status Behavior: When a user with Open Query permission responds to a query, the query status updates to Open. If a user only has the Answer Query permission (i.e., not Open Query permission), the query status is set to Answered. In other words, responses from Data Managers always set the query status to Open, while responses from Site users set the query status to Answered.
+
+CLOSING A QUERY - Single/Manual
+----------------------------------
+Steps:
+1. Navigate to the listing
+2. Click the Cell containing the query
+3. Optional: Enter a message
+4. Click Close
+
+NOTE: You can't close a query when the related data Item or Event Date is locked.
+
+CLOSING A QUERY - Batch Action
+---------------------------------
+Steps:
+1. Navigate to the listing
+2. Select Checkboxes for the rows with queries
+3. Optional: Select the Select All checkbox for the current page
+4. Click Queries > Close (opens the Close Query panel)
+5. For Close Query on, select Event Date or Item
+6. Optional: Enter a message in Message Details
+7. Click Close
+
+TRACKING QUERIES WITH SUMMARY LINKS
+--------------------------------------
+Every listing with queries offers summary links near the top of the page. You can click these links to go to the All Queries page, which is filtered to show only the queries created from that specific listing.
+
+Link Groups by Status: Open, Answered, Closed
+
+----------------------------------------------------------------------
+OBSERVATION ACTIONS
+----------------------------------------------------------------------
+
+CREATING OBSERVATIONS - Individual
+-------------------------------------
+Eligible Items: Form Items, single-function Form Items, and Event Dates using EDC or third party data.
+
+Steps:
+1. Navigate to the listing
+2. Click the Cell for the observation
+3. From the Observations tab, click Create Observation
+4. Choose category: Mismatch, Out of Range, or Unexpected
+5. Enter observation details
+6. Optional: Select Column in the "Insert column data" dropdown to add tokens
+7. Click Save
+
+Status: Creating an observation moves it to the Open status.
+
+CREATING OBSERVATIONS - Batch Action
+---------------------------------------
+Steps:
+1. Navigate to the listing
+2. Click Observations in the upper-right navigation bar
+3. Choose category: Mismatch, Out of Range, or Unexpected
+4. Click Cells for observations
+5. Click Apply
+6. Enter observation details
+7. Optional: Select Column to insert tokens
+8. Click Submit
+
+CONSTRAINT: You can't create, respond to, or close observations on locked Form Items or Event Dates.
+
+VISIBILITY: Observations are visible wherever the Item is displayed, so the observation follows the data in Core, Review, and Custom data listings.
+
+DECORATION: An observation decoration appears in each cell that contains at least one associated Open or Pending observation. Observations remain in the listing even if the cell value changes.
+
+ASSIGNING OBSERVATIONS
+------------------------
+Required Permissions: View All Listings and View Observations permissions can be assigned to an observation.
+
+Steps:
+1. Click the Row containing the observation
+2. From the Observation Details panel, click Reply > Assign
+3. Select user name from the Assign dropdown menu
+4. Enter message in the Message field
+5. Click Save
+
+Purpose: Assigning observations allows for tracking multiple reviews, questions between colleagues on a data item, or other collaboration.
+
+RESPONDING TO AN OBSERVATION
+-------------------------------
+Steps:
+1. Navigate to the listing
+2. Click the Cell containing the observation
+3. Click Reply
+4. Optional: Set status to Open or Pending
+5. Enter message
+6. Click Save
+
+Result: Responding to an observation changes the status to Open or Pending, depending on your selection.
+
+CLOSING AN OBSERVATION - Individual
+--------------------------------------
+Steps:
+1. Navigate to the listing
+2. Click the Cell containing the observation
+3. Click Close
+4. Optional: Enter a message
+5. Click Save
+
+Eligibility: Observations can be closed when Open or Pending.
+
+CLOSING AN OBSERVATION - Batch Action
+----------------------------------------
+Steps:
+1. Navigate to the listing
+2. Click Cells containing observations
+3. Click Close
+4. Optional: Enter a message
+5. Click Save
+
+EXPORTING OBSERVATIONS
+------------------------
+Steps:
+1. Navigate to the Observations page for the Study
+2. Click the Title of the observation listing
+3. From the Observations menu, select "Generate CSV"
+4. Refresh the page and click the "Download CSV" icon at top right
+
+File Contents: The CSV file contains the same columns as the observation listing, and any sorting or filters you apply in the listing also apply to the exported list.
+
+TRACKING OBSERVATIONS WITH SUMMARY LINKS
+-------------------------------------------
+Status Groups: Open, Pending, Closed
+
+----------------------------------------------------------------------
+PROTOCOL DEVIATIONS
+----------------------------------------------------------------------
+
+CREATING PROTOCOL DEVIATIONS - Single
+----------------------------------------
+Target Levels:
+- Subject-level: create on Subject.Name
+- Event-level: create on Event.Date
+- Form-level: create on Form.Name
+- Item-level: create on Item
+
+Steps:
+1. Navigate to the listing
+2. Locate the Cell for the target data
+3. Click the Cell to open the Cell Details panel
+4. If needed, click the Protocol Deviations tab
+5. Click Create PD
+6. Fill PD details:
+   - Create Protocol Deviation on: Select the column
+   - Summary: Explanation required
+   - Category: Required selection
+   - Date of Derivation: This is the date that the derivations occurred (required)
+   - Severity: Required selection
+   - SubCategory: Required selection
+   - Date Identified: This is the date that the derivations were identified (this may occur at or after the Date of Derivation) (required)
+   - Description: Optional
+7. Click Submit
+
+CREATING PROTOCOL DEVIATIONS - Bulk
+--------------------------------------
+Steps:
+1. Navigate to the listing
+2. Click PDs
+3. Click Create
+4. Select Rows (checkboxes) for PDs
+5. Click Apply
+6. In the Protocol Deviation Action panel, enter:
+   - Create Protocol Deviation on: Column selection
+   - Summary: Required
+   - Category: Required
+   - Date of Derivation: Required
+   - Severity: Required
+   - SubCategory: Required
+   - Date Identified: Required
+   - Description: Optional
+7. Click Submit
+
+INACTIVATING PROTOCOL DEVIATIONS
+-----------------------------------
+Steps:
+1. Navigate to the PD
+2. In the Protocol Deviation details, click Inactivate
+3. Select a Change Reason
+4. Click Save
+
+Default Change Reasons: "Updated information" and "Self-evident correction"
+
+Purpose: Inactivating a PD indicates that no further action is required or that it no longer applies.
+
+----------------------------------------------------------------------
+REVIEW LISTINGS
+----------------------------------------------------------------------
+All query actions can also be performed in Review Listings, which provide an additional layer of query review. You can set and view record statuses and provide reasons for each status.
+
+Review Status Values: In Progress, Reviewed, Unreviewed, Known Discrepancy
+
+Operations: A row's status can be set individually or in batches and filtered by review and query status.
+
+HEADERS-ONLY LISTINGS
+-----------------------
+Data listings created with only header fields do not support queries or observations.
+
+=== END PAGE ===
+
+
+================================================================================
+=== PAGE: Creating Custom Listings ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/custom-listings/
+
+OVERVIEW
+--------
+Workbench uses data listings to generate complex clinical data reports across a study. Users can create custom listings using drag-and-drop interfaces (Listing Builder) or by writing CQL queries directly. Custom listings can be assigned categories, shared publicly with others, or marked as private.
+
+NOTE: Clinical DataBase (CDB) is only available to CDB license holders. Contact your Veeva Services representative for details.
+
+ACCESSING LISTINGS
+-------------------
+From the Studies page, select a Study, then open the Listings page via:
+- Navigation Drawer icon
+- Study menu
+
+Four listing groups/tabs:
+- Review (playlist_add_check icon): Custom listings that are Review Enabled for reviewing incoming data
+- Core: Workbench automatically creates a Core Listing for each Form as data is imported
+- Public (public icon): All custom listings, which are not review enabled, that you have permission to view (includes own and others' public listings)
+- Private (lock_outline icon): All custom listings that you created and marked as private
+
+Click a listing Title to open it.
+
+NOTE: You can access Export Listings (including System Listings) from Export > Definitions.
+
+----------------------------------------------------------------------
+CREATING A CUSTOM LISTING - METHOD 1: LISTING BUILDER
+----------------------------------------------------------------------
+Steps:
+1. Navigate to your Study in Workbench
+2. From the "Create New" menu, select "Listing"
+3. Drag and drop Properties from Available to Selected Properties (or click Expand for individual properties)
+4. Click the Remove icon to delete unwanted properties
+5. Click "Items" in the Listing Builder menu
+6. Drag and drop Forms from Available to Selected (or click Expand for individual Items)
+7. Click the Remove icon to delete unwanted items
+8. Click "Arrange" in the Listing Builder menu
+9. Drag and drop to reorder properties, forms, and items
+10. Click "Views" to add Views; repeat steps 7-9 as needed
+11. Click "Rows" in the Listing Builder menu
+12. Select Row Structure:
+    - "By Subject" - displays multiple forms across events in a single row, independent of study schedule; schedule fields set to null
+    - "By Schedule" - displays form data from different events on separate rows (default; recommended for schedule-related fields)
+13. Click "Columns" in the Listing Builder menu
+14. Select Column Structure:
+    - "Wide (Side by Site)" - each column represents a single unique item/property
+    - "Stacked (Union)" - each column contains multiple items/properties stacked together (up to 5 per column)
+15. Click "Aliases" in the Listing Builder menu
+16. Enter Column Alias for non-default headers
+17. Click "Sort & Filter" in the Listing Builder menu
+18. Apply sort orders and filters to columns
+19. Optional: Click "Preview" (opens in a new window)
+20. Click "Validate and Save"
+21. Enter a unique Title
+22. Choose a Category from the dropdown
+23. Optional: Clear the Category field, enter a new category name, press Enter or select "Add Category"
+24. Optional: Select "Public" for Listing Access (default is "Private"; only the creator sees private listings)
+25. Optional: Select "Enabled" for Review (default is "Disabled")
+26. Enter a Description
+27. Click "Save"
+
+----------------------------------------------------------------------
+CREATING A CUSTOM LISTING - METHOD 2: CQL EDITOR
+----------------------------------------------------------------------
+Steps:
+1. Navigate to your Study in Workbench
+2. Open the Listings page from the Study menu or Navigation Drawer
+3. Choose a Core Listing or existing custom listing as a starting point
+4. Click the listing Title to open it
+5. Click "CQL Editor"
+6. Edit the CQL query to show the desired data
+7. Click "Apply"
+8. Review the listing; edit and reapply if needed
+9. From the Listing Menu, choose "Save As"
+10. Enter a unique Title
+11. Choose a Category from the dropdown
+12. Optional: Clear the Category field, enter a new category name, press Enter or select "Add Category"
+13. Optional: Select "Public" for Listing Access (default is "Private")
+14. Optional: Select "Enabled" for Review (default is "Disabled")
+15. Enter a Description
+16. Click "Save"
+
+----------------------------------------------------------------------
+FIELD DESCRIPTIONS IN CREATION DIALOG
+----------------------------------------------------------------------
+- Title: Must be unique within your Study
+- Category: Organize listings according to your organization's business practices
+- Listing Access:
+  - Public: Visible to all users with Workbench and Study access
+  - Private: Only the creator can see it
+- Review:
+  - Enabled: Listings appear in the Review group and allow you to review incoming data and identify any issues
+  - Disabled: Default setting
+- Description: Text description of the listing
+
+----------------------------------------------------------------------
+COPY A SINGLE LISTING INTO ANOTHER STUDY
+----------------------------------------------------------------------
+Steps:
+1. Open the Listing to copy
+2. From the Listing menu (arrow icon), select "Copy to"
+3. In the Copy to Study dialog, select the target Study
+4. Click "Copy"
+5. In the Save Listing As dialog, modify properties as needed
+6. Click "Save"
+
+NOTE: If there are any study design differences between the two Studies, CDB may mark your listing as invalid. Use the CQL Editor or the Listing Builder to revise the listing until all errors are resolved and the listing is valid.
+
+----------------------------------------------------------------------
+EDITING A CUSTOM LISTING
+----------------------------------------------------------------------
+
+Method A - Via Listing Builder:
+1. Navigate to your Study in Workbench
+2. Open the Listings page from the Study menu or Navigation Drawer
+3. Locate the listing to edit
+4. Click the listing Title to open it
+5. Click "Modify"
+6. Make changes
+7. Optional: Click "Preview" (opens in a new window)
+8. Click "Validate and Save"
+
+Method B - Via CQL Query:
+1. Navigate to your Study in Workbench
+2. Open the Listings page from the Study menu or Navigation Drawer
+3. Locate the listing to edit
+4. Click the listing Title to open it
+5. Click "CQL Editor"
+6. Edit the CQL query
+7. From the Listings menu, select "Save"
+
+Method C - Via Properties:
+1. Navigate to your Study in Workbench
+2. Open the Listings page from the Study menu or Navigation Drawer
+3. Locate the listing to edit
+4. Click the listing Title to open it
+5. Click the Arrow icon to open the Listing menu
+6. Select "Properties"
+7. In the Properties dialog, click "Edit"
+8. Make changes
+9. Click "Save"
+
+CONSTRAINT: You can't edit the properties of a listing that is invalid. To edit the properties, update the listing's CQL statement so that it is valid.
+
+CREATION METHOD RESTRICTION: If you created your listing in the Listing Builder, you can edit it with the Listing Builder or by modifying its CQL statement in the CQL Editor. Otherwise, you can only edit the listing's CQL or its properties.
+
+----------------------------------------------------------------------
+DELETING A CUSTOM LISTING
+----------------------------------------------------------------------
+Steps:
+1. Navigate to your Study in Workbench
+2. Open the Listings page from the Study menu or Navigation Drawer
+3. Locate the listing to delete
+4. Hover over the listing Title to show the Listing Menu
+5. Click the Arrow icon to open the Listing menu
+6. Select "Delete Listing"
+7. Workbench deletes the listing
+8. If the listing was the only one in its category, the category is also deleted
+
+CONSTRAINT: You can delete custom listings that you created. Note that you can't delete Core Listings, or any custom listings that another user created.
+
+----------------------------------------------------------------------
+EXAMPLE CUSTOM LISTINGS
+----------------------------------------------------------------------
+NOTE: Examples use the fictional "Deetoza" study from Verteo Pharma. To recreate any examples in your own study, update any references to Items, Item Groups, Forms, and Events to point to definitions that exist in your own study.
+
+Example 1: Dosage Listing (Analysis category)
+CQL:
+    select @HDR.Subject, @HDR.Event.Name as Event, @HDR.Event.Date,
+    dosing.start_date_and_time as Start_DateTime,
+    dosing.stop_date_and_time as Stop_DateTime,
+    dosing.actual_dose as Actual_Dose,
+    dosing.dose_units as Units,
+    dosing.dose_route as Route,
+    dosing.dose_frequency as Frequency
+    from EDC.Dosing
+    where @Form.Status = 'submitted__v' or @HDR.Event.Status IN ('did_not_occur__v')
+
+Description: Shows the following items from the Dosing form: Actual Dose, Units, Route, and Frequency. Because the Deetoza study reuses one Dosing form definition for each Treatment Visit event, the listing also shows the Name of the event and the Event Date. This means that the listing includes a row for each treatment visit completed by each subject. This listing excludes any forms not in the Submitted status or any forms within an Event marked as Did Not Occur. This example listing is in the Analysis category.
+
+NOTE: Uses aliases (as) to shorten column names.
+
+Example 2: Subject Gender Report (Reports category)
+CQL:
+    select `subject_gender` as Gender, Count(@HDR.Subject.Name) as CNT,
+    (Round(Count(@HDR.Subject.Name)/(Select Count(@HDR.Subject.Name)
+    from EDC.demographics ttl_subj)*100,2)) as Percentage
+    from EDC.demographics
+    where @Form.Status = 'submitted__v' or @HDR.Event.Status in ('did_not_occur__v')
+    group by `subject_gender`
+    order by Percentage desc
+
+Description: Shows the percentage of Subjects by gender, based on the Subject Gender (subject_gender) item from the Demographics form. The query uses the Round() and Count() functions and arithmetic operators to calculate the percentage of the total number of Subjects that make up each gender. This listing excludes any Subjects with their Demographics form not in the Submitted status or any within a Screening event marked as Did Not Occur.
+
+Category note: Reports category. Verteo Pharma categorizes any listings meant for reporting within this category.
+
+----------------------------------------------------------------------
+DOWNLOAD A LISTING DEFINITION
+----------------------------------------------------------------------
+File format: Text (.txt)
+File naming convention: "Vault ID-Study ID <Listing Name> Definition datetime.txt"
+Contents: The CQL statement
+
+Steps:
+1. Open the Listing to download
+2. From the Listing menu (arrow icon), select "Download Definition"
+3. Save the file; open in a preferred text editor
+
+----------------------------------------------------------------------
+FORM CHANGE LOG
+----------------------------------------------------------------------
+Purpose: Download the Form Change Log for a Listing to review historical changes to the forms referenced.
+
+Steps:
+1. Navigate to the Listing to review
+2. From the Listing menu (arrow icon), select "Form Change Log"
+3. Workbench creates a log file; a notification with a download link appears in the bottom-left corner; click to download
+
+----------------------------------------------------------------------
+VIDEO RESOURCES
+----------------------------------------------------------------------
+- "Listing Builder: Selecting Items and Properties" (23R3)
+- "Listing Builder: Setting Listing Structure" (23R3)
+- "Listing Builder: Validations" (23R3)
+- "Listing Builder: Modify Listings" (23R3)
+
+----------------------------------------------------------------------
+PERMISSIONS & SHARING
+----------------------------------------------------------------------
+- Users can mark listings as "Public" (visible to anyone with Workbench and Study access) or "Private" (only creator visibility)
+- License requirement: Clinical DataBase (CDB) is only available to CDB license holders
+
+=== END PAGE: Creating Custom Listings ===
+
+
+================================================================================
+=== PAGE: Browsing Views ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/browsing-views/
+
+OVERVIEW
+--------
+Views are virtual tables based on the result set of a CQL statement. Views can combine other Views and Forms to create View Listings, displaying rows and columns from one or more real tables in the study database. Data recreation occurs each time you open a view using the view's CQL statement.
+
+PREREQUISITES & PERMISSIONS
+-----------------------------
+
+Required Study Roles:
+- CDMS Data Manager
+- CDMS Lead Data Manager
+- CDMS Super User
+
+Specific Permissions Table:
+
+| Type                  | Permission Label | Description                                                                                               |
+|-----------------------|-----------------|-----------------------------------------------------------------------------------------------------------|
+| Functional Permission | Workbench Tab    | Ability to access and use the Data Workbench application, via the Workbench tab                           |
+| Functional Permission | Browse View      | Ability to access the Views tab within Workbench and browse Views. Ability to save a View as a Check       |
+
+Additional Requirement: Users must possess the "Restricted Data Access" permission if the study contains restricted data.
+
+NAVIGATION PATHS
+-----------------
+- Access via Navigation Drawer or Study menu on Studies page
+- Click a view's Title to open it directly
+- Hover over Title to show View menu, then select "Open"
+- Reachable by clicking Study Name in Breadcrumb menu
+
+STEP-BY-STEP PROCEDURES
+-------------------------
+
+ACCESSING VIEWS:
+1. Navigate via Navigation Drawer or Study menu on Studies page
+2. Click view's Title to open, OR hover Title to show View menu
+3. Select "Open" from menu
+
+SEARCH FOR A VIEW:
+1. Navigate to Study in Workbench
+2. Click Search button (top navigation)
+3. Select/clear checkboxes in Type dropdown to modify search scope
+4. Select Column to search (default: Title)
+5. Enter Search Text
+6. Click Search or press Enter
+7. Click view Title in Results section
+8. Click Close to exit Search panel
+
+Search Note: This search uses "contains" matching across Title, Category, Objective, Description, and Source columns. Default searches across all object types with checkbox filtering available.
+
+SORT VIEWS LIST:
+1. Navigate to Views page
+2. Locate desired column
+3. Hover to show Sort & Filter button
+4. Click Sort & Filter
+5. Expand "Sort by"
+6. Select Ascending or Descending
+7. Click OK
+
+FILTER VIEWS LIST:
+1. Navigate to Views page
+2. Locate desired column
+3. Hover to show Sort & Filter button
+4. Click Sort & Filter
+5. Expand "Condition"
+6. Select Operator
+7. Enter Value (dates use YYYY-MM-DD format or calendar picker)
+8. Optional: Click Compare to select column comparisons
+9. Click OK
+
+RESET FILTER:
+1. Open Sort & Filter menu
+2. Click Clear
+
+HIDE COLUMN:
+1. Navigate to view
+2. Hover over Column Header to show Sort & Filter menu
+3. Click Hide Column
+4. Click Unhide Columns to show all hidden columns
+
+Note: Hidden columns are indicated by an "orange, dotted line" representation.
+
+SHOW CQL FOR A VIEW:
+1. Navigate to Views
+2. Locate View in list
+3. Hover over Title to show View menu
+4. Select "Show CQL"
+
+MARK VIEWS AS FAVORITE:
+1. Navigate to desired view
+2. Click "Add to Favorites"
+3. Access via Favorites menu in top navigation after selecting Study
+4. Click linked Object Name to open
+5. To remove: Click "Remove from Favorites" or "Remove" in Favorites menu
+
+PIN COLUMNS IN VIEW:
+1. Navigate to View
+2. Click push_pin Columns
+3. Select Number of columns to pin (count from left)
+4. Click outside Pin Columns menu
+
+GENERATE CSV FOR VIEW:
+1. Navigate to Views
+2. Click to open View
+3. From View menu, select "Generate CSV"
+4. Click CSV generated link in toast notification to download
+5. Alternate: Click Download in Latest Download column from Views listing
+
+REVIEW CQL IN CQL EDITOR:
+1. From Actions menu, select "CQL Editor"
+2. Drag orange border to resize panel
+3. Click Pop Out to open in separate window
+4. Click CQL Editor and Reference CQL tabs to switch statements
+
+SORTABLE/FILTERABLE COLUMNS
+-----------------------------
+- Title
+- Category
+- Objective
+- Created On
+- Created By
+- Modified On
+- Modified By
+- Last Uploaded
+
+VIEW PAGE COMPONENTS
+---------------------
+
+View Header displays:
+- Category (automatically set to "layers View")
+- Associated Forms (auto-generated from Forms in FROM clause)
+
+Datasheet Features:
+- Displays up to 50 rows per page
+- Navigation via left/right Arrow buttons
+- Direct page navigation by entering Page Number and pressing Enter
+- Pin columns to remain visible when scrolling horizontally
+- Column width adjustment via drag between column headers
+- View Listings display up-to-date data, decorations, and access to associated queries
+
+ACTIONS MENU OPTIONS
+---------------------
+- Open CQL Editor
+- Generate CSV
+- Show CQL
+
+CQL EDITOR FEATURES
+---------------------
+- Review CQL statement for View
+- Review reference CQL statement from listing
+- Drag orange border to resize
+- Pop Out button opens separate window
+- Toggle between "CQL Editor" and "Reference CQL" tabs
+
+=== END PAGE: Browsing Views ===
+
+
+================================================================================
+=== PAGE: Clean Patient Tracker ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/clean-patient-tracker/
+
+OVERVIEW
+--------
+The Clean Patient Tracker provides a centralized, subject-centric page for data managers to review the data cleanliness of each patient in a study. Data cleanliness encompasses completeness, accuracy, and absence of issues.
+
+KEY FEATURES
+-------------
+- Subject Grid: Display cleanliness status across all subjects
+- Direct Action: Immediate engagement with data management tasks
+- Visual Charts: Progress insights and site performance identification
+- Advanced Filtering: Segmentation by site, country, cohort
+- Reporting: CSV format progress download capability
+
+PREREQUISITES & PERMISSIONS
+-----------------------------
+
+Required Study Roles:
+- CDMS Lead Data Manager
+- CDMS Data Manager
+
+Custom Role Requirements:
+- "View All Listings" functional permission
+- "Restricted Data Access" permission (if applicable)
+
+CLEAN STATUS DEFINITION
+-------------------------
+
+A subject achieves "clean" status when ALL the following criteria are met:
+
+1. All Queries Closed: The system closes all open or answered queries.
+2. All Checks Completed: All data checks have run successfully without any invalid executions.
+3. All Review Listings Completed: No rows for the given subject are new or in progress.
+4. SDV Complete: All required Source Data Verification (SDV) is complete.
+5. All Terms Coded: There are no uncoded medical terms.
+
+Clean Column Display: This column shows "true" when the subject is clean. When the subject isn't clean, this column shows "false". A subject is considered clean when there are zero incomplete SDVs, open queries, answered queries, uncoded terms, and incomplete checks. If all these counts are zero, the subject is deemed clean. Overdue events are NOT included in this determination.
+
+Additional Note: The system determines a subject's cleanliness by the Clean status of the submitted data. It captures overdue events, missing forms, and/or in-progress log forms independently of the Clean status.
+
+SUBJECT GRID COLUMNS (COMPLETE LIST WITH DESCRIPTIONS)
+--------------------------------------------------------
+
+| Column               | Description                                                                                                                                                                                                                                              |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Subject Name         | The Subject ID (Name) of the Subject. Clicking opens the subject's Casebook in Veeva EDC Review tab.                                                                                                                                                    |
+| Subject Status       | Reflects the current operational status of the subject.                                                                                                                                                                                                   |
+| Country              | The study country assignment for the subject.                                                                                                                                                                                                             |
+| Arm                  | The Arm the subject is assigned to. If there is no assigned Arm, this column is blank.                                                                                                                                                                    |
+| Cohort               | The Cohort the subject is assigned to. If there is no assigned Cohort, this column is blank.                                                                                                                                                              |
+| Site                 | The Site number assigned to the Subject.                                                                                                                                                                                                                  |
+| Latest Event         | The most recent Event based on the entered Event Date, including scheduled, unscheduled, and non-EDC events.                                                                                                                                              |
+| In-Progress Log Forms| The count of In-Progress and/or In-Edit log forms for each subject. Excludes overdue evaluation; Serious Adverse Events require attention.                                                                                                                |
+| Overdue Events       | The number of Events in the Overdue status for the Subject (scheduled, incomplete Events where the Planned Date is earlier than the current date, and the Event is NULL and not entered).                                                                  |
+| Overdue Forms        | The number of forms overdue for a given subject is determined when the following conditions are met: the overdue form date is earlier than today, the form is not submitted, and the form is not marked as Intentionally Left Blank (ILB). Blank repeating forms and third-party forms are excluded from the overdue count. |
+| Incomplete SDV       | The total count (number) of Event Dates and/or Visit Methods that are SDV Required and incomplete.                                                                                                                                                        |
+| Open Queries         | The total count (number) of Queries in the Open status. This includes both EDC and third-party queries. Clicking opens filtered query listing.                                                                                                            |
+| Answered Queries     | The total count (number) of Queries in the Answered status. This includes both EDC and third-party queries. Clicking opens filtered listing for action.                                                                                                   |
+| Uncoded Terms        | The total count (number) of coding terms where the Coding Status is Open, Uncoded, Rejected, Noncurrent, or Updated.                                                                                                                                     |
+| Incomplete Reviews   | The total count (number) of incomplete review listings. Clicking opens Review Dashboard filtered by subject. Based on review-enabled listings containing subject name and site number/name. Includes changes.                                              |
+| Incomplete Checks    | This column shows the number of active Checks that didn't run as scheduled for the Study. Hourly scheduling may indicate missing third-party sources or study design changes.                                                                              |
+| Clean                | This column shows "true" when the subject is clean. When the subject isn't clean, this column shows "false".                                                                                                                                              |
+| Summary              | This column indicates whether the Subject is signed, frozen and/or locked.                                                                                                                                                                                |
+
+FILTER OPERATORS (COMPLETE LIST WITH DESCRIPTIONS)
+----------------------------------------------------
+
+COMPARISON OPERATORS:
+- = (Equals): Matches values that are identical.
+- != (Does not equal): Matches values that are not identical.
+- > (Greater than): Matches values numerically greater than the specified value.
+- < (Less than): Matches values numerically less than the specified value.
+- >= (Greater than or equal to): Matches values numerically greater than or equal to the specified value.
+- <= (Less than or equal to): Matches values numerically less than or equal to the specified value.
+- BETWEEN...AND...: Check whether a value is within a range of values.
+
+LIST OPERATORS:
+- IN(): Checks if a value matches any value in a specified list.
+- NOT IN(): Checks if a value does not match any value in a specified list.
+
+Note: Values in the list must be separated by a comma. For example, Site IN [0001,0002] returns all subjects that are in site 0001 and/or site 0002. Country Not IN [Canada, USA, Mexico] returns subjects that are not from Canada, USA, or Mexico.
+
+VALUE EXISTENCE:
+- IS NULL: Finds entries where the field is empty (has no value).
+- IS NOT NULL: Finds entries where the field is not empty (has any value).
+
+TEXT SEARCH OPERATORS:
+- CONTAINS: Checks if a specified sequence of characters exists anywhere within the value.
+- DOES NOT CONTAIN: Checks if a specified sequence of characters does not exist anywhere within the value.
+- STARTS WITH: Checks if a value begins with a specific sequence of characters.
+- ENDS WITH: Checks if a value ends with a specific sequence of characters.
+
+Note: Text search operators are case-insensitive.
+
+STATUS VALUES
+--------------
+Query Statuses: Open, Answered
+Coding Status Values: Open, Uncoded, Rejected, Noncurrent, Updated
+Check Status: Active (didn't run as scheduled)
+Summary Column Status Indicators: Signed, Frozen, Locked
+
+CHART DESCRIPTIONS
+-------------------
+
+SITE CHART:
+- Overview: The Site Chart provides a high-level overview of data quality across different sites, making it easy to identify which sites need the most attention.
+- X-axis: The percentage of subjects with overdue data and/or in-progress log forms.
+- Y-axis: The percentage of subjects requiring cleaning.
+- Bubble representation: Each bubble on the chart represents a site.
+- Bubble Size: The bubble size indicates the total number of subjects at that site. Larger bubbles mean more subjects.
+- Bubble Color: The bubble color represents the country the site is located in, allowing for quick geographical insights.
+
+SUBJECT STATUS CHART:
+- The Subject Status Chart helps you prioritize your cleaning efforts by showing which subject statuses require the most cleaning attention. This chart displays subjects with outstanding cleaning requirements, categorized by their current status.
+
+INTERACTIVE FEATURES:
+- Both the Site Chart and the Subject Status Chart are fully interactive with each other and the main subject grid.
+- Interactive Filtering: Clicking on elements within one chart (e.g., a specific site on the Site Chart or a subject status on the Subject Status Chart) will automatically filter the data displayed in the other chart and the main subject grid.
+- Maximizing and Zoom: You can maximize either chart for a more detailed view. For the Site Chart, you can use zoom controls to focus on specific data points.
+
+STEP-BY-STEP PROCEDURES
+-------------------------
+
+DOWNLOAD A SUBJECT REPORT:
+1. Navigate to the Clean Patient Tracker.
+2. From the Subjects menu, select Download Subject Report.
+3. Save the CSV file.
+
+Note: The CSV file reflects the current view of the subjects grid with applied filters.
+
+DOWNLOAD FORM AND EVENT REPORTS:
+1. On the same page, click Generate Reports at the top-right corner of the screen.
+2. Refresh the page to see Reports as the new option.
+3. Click Reports to download the ZIP file.
+
+Note: The ZIP file contains both the Event and Form progress reports. The system generates these reports hourly. A report can only be generated if one hasn't been generated in the past hour.
+
+FILTER BY SUMMARY STATUS:
+1. Hover over the Summary column to show the Filter icon (filter_list).
+2. Click the Filter icon (filter_list) to open the Sort & Filter menu.
+3. Under Value, click Select Values.
+4. Select the checkboxes for the Values you want to filter by.
+5. To clear the filter, click Clear or remove values one-by-one by unchecking each box.
+6. Click OK to close the dialog.
+7. Click OK again to apply the filter.
+
+Example: In the Summary column, you can filter to return subjects that are signed but not locked, regardless of their frozen status.
+
+MANAGE QUERIES:
+- To manage queries, click the number in the Open Queries or Answered Queries columns to jump to a filtered list. From there, you can respond to or close the queries.
+
+VIEW INCOMPLETE REVIEWS:
+- Clicking the link in the Incomplete Reviews column opens the Review Dashboard filtered by the incomplete review listings for the given subject.
+
+SITE FILTERING:
+- When you click a Site name in the panel, the entire view, including both the charts and the subject grid, instantly updates to show data only for that selected site. To see all sites again, simply deselect the Site in the panel.
+
+BUTTON LABELS AND MENU OPTIONS
+---------------------------------
+Main Menu Options: Subjects menu, Study menu, Navigation Drawer
+Subject Report Menu: From the Subjects menu, select Download Subject Report.
+Report Generation: Click Generate Reports at the top-right corner of the screen.
+Reports Download: Click Reports to download the ZIP file.
+Filter Panel Controls: Click Close to close the Filters panel. Click Filter to reopen it.
+Sort & Filter Menu Actions: Ascending (A to Z), Descending (Z-A), Reset
+Multi-Select Filter Actions: Select Values, Clear
+
+NOTES, WARNINGS, AND TIPS
+----------------------------
+- Log Forms Note: Log forms are not part of the scheduled data collection and are not considered overdue. They also do not contain defined Event Dates. Users should be attentive to any Serious Adverse Events still in-progress.
+- Overdue Forms Exclusions: Blank repeating forms and third-party forms are excluded from the overdue count. Overdue forms are not part of the subject's clean score calculation.
+- Review Listings Basis: The incomplete review column is based on review-enabled listings, where the review listing must contain the subject name and site number (or site name). Note that Review Listings with changes are also included in this count.
+- Incomplete Checks: Reasons for incomplete checks include a missing third party source, a missing third party data package, or a study design change. Once the Check is modified to accommodate the change and runs successfully, this column updates accordingly.
+- Incomplete Reviews Calculation: Incomplete reviews total by adding all invalid review listings and review listings containing the subject where at least one row associated with the subject is Unreviewed, In-Progress or No Review.
+
+=== END PAGE: Clean Patient Tracker ===
+
+
+================================================================================
+=== PAGE: Review Dashboard ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/dashboard/
+
+OVERVIEW
+--------
+The Review Dashboard helps data managers track data cleaning progress and manage queries throughout clinical trials. It provides summary information for each Review Listing with record counts, status summaries for review statuses, and two charts: Outstanding Queries and Outstanding Query Summary by Subject Status.
+
+PREREQUISITES & PERMISSIONS
+-----------------------------
+
+Required Study Roles:
+- CDMS Data Manager
+- CDMS Lead Data Manager
+- CDMS Super User
+
+Custom Role Requirements: Workbench access permissions and Restricted Data Access permission if applicable.
+
+NAVIGATION PATHS
+-----------------
+- Dashboard page accessible via Navigation Drawer after selecting Study
+- Also accessible via Study menu on Studies page
+- Reachable by clicking Study Name in Breadcrumb menu
+
+REVIEW LISTING TABLE COLUMNS
+------------------------------
+
+| Column               | Description                                                    |
+|----------------------|----------------------------------------------------------------|
+| Review (Title)       | The title of the review listing                                |
+| Category             | The category of the listing                                    |
+| Record Count         | Total number of records in the listing                         |
+| Not Reviewed         | Count of records not yet reviewed                              |
+| In Progress          | Count of records with review in progress                       |
+| Reviewed             | Count of records that have been reviewed                       |
+| Known Discrepancy    | Count of records marked as known discrepancy                   |
+| w/ Change            | Count of records with changes                                  |
+| w/ Answered Queries  | Count of records with answered queries                         |
+| w/ Open Queries      | Count of records with open queries                             |
+| Data Refreshed       | Timestamp of last data refresh                                 |
+
+CHART DESCRIPTIONS
+-------------------
+
+OUTSTANDING QUERIES CHART:
+- Displays a donut chart of Open and Answered queries
+- Shows a count of queries in each Query Status below the chart
+
+SUBJECTS WITH OUTSTANDING QUERIES BY STATUS CHART:
+- Displays a stacked bar chart of Subjects with and without outstanding queries
+- Breaks down across these subject statuses: Pre Screen, Randomized, In Screening, Screen Failure, Enrolled, and Withdrawn
+
+STEP-BY-STEP PROCEDURES
+-------------------------
+
+TO SORT LISTINGS:
+1. Navigate to the Dashboard
+2. Locate desired column
+3. Hover to reveal Sort & Filter button
+4. Click Sort & Filter icon
+5. Expand "Sort by"
+6. Select Ascending or Descending
+7. Click OK
+
+TO FILTER LISTINGS:
+1. Navigate to Dashboard
+2. Locate column for filtering
+3. Hover to show Sort & Filter button
+4. Click Sort & Filter
+5. Expand "Condition"
+6. Select Operator
+7. Enter Value (dates use YYYY-MM-DD format)
+8. Click OK
+
+TO DOWNLOAD PROGRESS REPORT:
+1. Navigate to Dashboard
+2. Select Download Progress Report from menu
+3. Wait for CSV notification
+
+STATUS FILTER OPTIONS (QUICK FILTERS)
+----------------------------------------
+- Not Started
+- In Progress
+- Invalid
+- Complete
+- w/ Warnings
+- Disabled
+
+MENU OPTIONS & BUTTON LABELS
+-------------------------------
+
+Dashboard Menu Options:
+- Download Progress Report
+- Download Object Summary
+- Download Deletion Log
+
+Other Buttons:
+- Summary (show/hide)
+- Hide Queries / Show Queries
+- Close (Summary panel)
+- Reset (filters)
+- Remove (individual filters)
+
+PROGRESS REPORT CONTENTS
+--------------------------
+Includes per-listing data:
+- Review Listing title
+- Category
+- Objective
+- Review Progress
+- Reviewed count
+- Not Reviewed count
+- In Progress count
+- Known Discrepancy count
+- Listing Review Status
+- Records with Answered Queries
+- Records with Open Queries
+- Last Run timestamp
+- Last Refresh timestamp
+- Snapshot Creation Status
+- Low/High Threshold Counters (refresh performance metrics)
+
+OBJECT SUMMARY COLUMNS
+-------------------------
+CSV contains: Vault ID, Study Name, Object ID, Type, Source(s), Object Name, Short Name, Category, Description, Objective, CQL Syntax, Created/Modified/Approved/Deployed metadata, and status fields.
+
+DELETION LOG COLUMNS
+----------------------
+Audit trail including: Vault ID, Study Name, Type, Object details, creation/modification/approval/deployment info, deletion metadata (deleted by, date, comments), cloning information, and Check-related fields.
+
+NOTES, WARNINGS, AND TIPS
+----------------------------
+- Dashboard Refresh Timing: Workbench refreshes the dashboard's Review Progress grid every sixty (60) minutes or when a newly imported data package is applied.
+- Review Status Visibility: Changes to Review Status don't display in the dashboard until the next refresh occurs.
+- Query Chart Updates: Workbench refreshes the query charts as changes are made.
+- Review Listings Source: The Dashboard pulls from all review-enabled listings. Review Listings with changes are considered incomplete in the Review Dashboard.
+
+=== END PAGE: Review Dashboard ===
+
+
+================================================================================
+=== PAGE: Importing Veeva EDC Data ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/importing-vault-edc-data/
+
+OVERVIEW
+--------
+Data from Veeva EDC flows incrementally into Veeva CDB. CDB creates a Core Listing for each Form in your study. Data from Veeva EDC is normalized at the form level.
+
+PREREQUISITES & PERMISSIONS
+-----------------------------
+
+Default Access: Users with the standard CDMS Lead Data Manager study role or the Vault Owner security profile can perform the described actions by default.
+
+Required Functional Permissions:
+
+| Permission              | Description                                           |
+|------------------------|-------------------------------------------------------|
+| EDC Tools Tab          | Ability to access the EDC Tools tab                   |
+| Manage Jobs            | Ability to create, edit, and delete scheduled jobs     |
+| View Import            | Ability to access the Import page                      |
+| Download Import Package| Ability to download import packages                    |
+
+Additional Permission: Restricted Data Access - Required to view restricted data in Studies containing restricted data.
+
+Restricted Data Access Restriction: Users without the Restricted Data Access permission can download the import package log, but they can't download the data file. Users with Restricted Data Access can download a package with blinded data.
+
+IMPORT SCHEDULES
+-----------------
+Incremental Imports: Every fifteen (15) minutes for new data. This happens automatically, without any action required from the user.
+
+Design Changes: Loaded once a day at 00:00 GMT.
+
+Design Change Protocol: If a design change is detected, all incremental refreshes are paused until 00:00 GMT when the latest study design is loaded. When there is a change to your study's design or a load error, CDB will pause the incremental imports (every 15 minutes). When this occurs, CDB displays a banner indicating this on the Import page.
+
+IMPORT PACKAGE CONTENTS
+-------------------------
+Incremental import packages include:
+- Study properties
+- Site properties
+- Subject properties
+- All casebook data
+- Queries
+- SDV Status
+- DMR Status
+
+CORE LISTING COLUMNS
+----------------------
+Default columns in each Core Listing:
+- Study.Name
+- Site.Name
+- Site.PI
+- Event.Name
+- Event.Date
+- Event.Status
+- Subject.Name
+- Subject.Status
+- A column for each Item on the Form
+
+Important caveat: Note that an administrator may have configured your Study to have different core listing columns.
+
+Default CQL Query Template: SELECT @HDR, * from source.filename
+
+COMPLETE LIST OF IMPORT STATUSES (15 STATUSES)
+-------------------------------------------------
+
+| Status                              | Description                                                                                                                        |
+|-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Queued                              | The package is in the processing queue. There is a package ahead of this one in line that also contains changes.                   |
+| Paused                              | CDB detected a change in the manifest, and so import is paused until you approve or reject the package.                            |
+| Approved                            | The change in the manifest was approved. CDB will now import the package.                                                          |
+| Rejected                            | The change in the manifest was rejected.                                                                                            |
+| Skipped                             | The package was skipped and not imported. Another package was imported for the Source before this package was processed.             |
+| In Progress                         | The import process has begun for this package, and Workbench has not identified any errors or warnings.                            |
+| In Progress (with warnings)         | The import process is ongoing, but Workbench has identified a warning.                                                              |
+| Error                               | Import failed because there are one or more errors in the import package.                                                          |
+| Complete                            | Workbench imported the package successfully, with no errors or warnings.                                                            |
+| Complete (with warnings)            | Workbench imported the package successfully, but there are one or more warnings.                                                    |
+| Not Imported                        | Workbench skipped this package because a newer package for the same source was uploaded before processing began.                    |
+| Reprocess in Progress               | Workbench has begun reprocessing this package because a new package from another source was imported.                               |
+| Reprocessed Complete                | Workbench finished reprocessing this package with no errors or warnings.                                                            |
+| Reprocessed Complete (with warnings)| Workbench finished reprocessing this package, but there are one or more warnings.                                                   |
+| Reprocessed Error                   | Reprocessing failed.                                                                                                                |
+
+STEP-BY-STEP PROCEDURES
+-------------------------
+
+DOWNLOAD IMPORT PACKAGE:
+1. Navigate to Import for your Study
+2. Locate Source in source list
+3. Click Packages to open Packages page
+4. Locate import package in list
+5. Click Package link
+6. Extract files from ZIP folder
+
+DOWNLOAD LOGS:
+1. Navigate to Import for Study
+2. Locate Source in source list
+3. Click Packages
+4. Locate import package
+5. From Package menu, select "Download Logs"
+
+DOWNLOAD ISSUE LOG (ALTERNATIVE METHOD):
+1. Navigate to Packages page for Source
+2. Locate import package
+3. From Package menu, select "Download Logs"
+
+VIEW ISSUE LOG (IN-APPLICATION):
+1. Navigate to Packages page for Source
+2. Locate import package
+3. From Package menu, select "View Package Details"
+4. In Package Details panel, click Issues
+5. Optional: Click Download to download CSV
+
+PRIMARY SOURCE HEADER INFORMATION
+-----------------------------------
+- Download link for Import Summary
+- Exported Date
+- Imported Date
+- Last Design Change timestamp
+- Form Record Count
+- Forms Impacted
+
+Import Summary Contents (daily breakdown):
+- Date
+- Number of Incremental Packages
+- Number of Full Packages
+- Errors indicator (Yes/No)
+
+Filterable by: Import Date Range
+
+AUTOMATIC REPROCESSING
+------------------------
+Workbench automatically reprocesses production third-party data packages that contain the following recoverable warning codes 24 hours after the import or last reprocess time:
+
+Recoverable Warning Codes:
+- D-002: Site not found
+- D-003: Subject not found
+- D-004: Event not found
+
+Limitation: Workbench does not reprocess packages with other warning or error codes because the reprocess looks for newly entered data from the Primary Source, and only the above warnings can resolve via newly entered data. Note that automatic reprocessing is only for production environments, not TST, TRN, or VAL.
+
+NOTES, WARNINGS, AND TIPS
+----------------------------
+- Auto-swap Requirement: For an import package to move into the Complete import status, a Workbench user in your Study must open a listing. Otherwise, the import stays in the In Progress status. If your Study has the auto swap feature enabled, this isn't required. This is the case for all incremental and OpenEDC studies, as they have the auto swap feature enabled by default.
+- Email Notifications: When import is finished, Workbench sends you, as well as any other users subscribed to the Source, an email notification. If the reprocessing of a package results in a change from the previous load, Workbench will also send a notification to you and users subscribed to that Source.
+- Data Normalization: Data from Veeva EDC is normalized at the form level.
+
+RESTRICTED (BLINDED) DATA RULES
+----------------------------------
+For blinded users lacking Restricted Data Access permission:
+- Restricted items: CQL projections exclude restricted columns and derived columns referencing them
+- Restricted rows: Result sets exclude all Form/Item Group rows
+- Restricted listing files: Only default @HDR columns appear
+- Restricted sources: All Items excluded; @HDR columns remain visible
+
+=== END PAGE: Importing Veeva EDC Data ===
+
+
+================================================================================
+=== PAGE: Importing Third Party Data ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/importing-third-party-data/
+
+OVERVIEW
+--------
+This guide explains how to import clinical data from third-party systems into Veeva's Clinical DataBase (CDB) for cleaning and reporting in the CDB Workbench application.
+
+PREREQUISITES & CONFIGURATION REQUIREMENTS
+---------------------------------------------
+
+Configuration Requirements:
+- Create a Study, Study Country, and Study Sites
+- Create and publish Casebook Definition with design definitions and study schedule
+- Create Casebook records for each Subject
+
+Required Permissions:
+Users need "CDMS Lead Data Manager" role or custom roles with these functional permissions:
+- View Workbench
+- View Import
+- API Access
+- Approve Import
+- Download Import Package
+- Upload 3PD Packages
+
+DATA PREPARATION: CSV FILE REQUIREMENTS
+------------------------------------------
+
+Four Required Columns (customizable names, case-sensitive):
+
+| Column           | Description                                                                                |
+|-----------------|--------------------------------------------------------------------------------------------|
+| Study            | Study Name from study__v record                                                            |
+| Site             | Site Name/number                                                                            |
+| Subject          | Subject ID from Name field                                                                  |
+| Event            | Associated visit/event                                                                      |
+
+Optional Columns:
+
+| Column              | Description                                                                             |
+|---------------------|-----------------------------------------------------------------------------------------|
+| Form                | Required if importing multiple forms in single CSV                                       |
+| Form Sequence       | Required for repeating forms                                                             |
+| Item Group          | For multiple item groups per form                                                        |
+| Item Group Sequence | For repeating item groups                                                                |
+| Row ID              | Unique row identifier (legacy in 21R2 and earlier)                                       |
+
+Additional Row Identification Fields (21R3+):
+- groupid
+- distinctid
+- rowexternalid
+
+Site Column Optional Note: If you don't define a Site column in the manifest file and exclude the column from the CSV file, then Workbench can match based on the Subject column. Workbench expects Subject IDs to be unique at the Study level when doing so.
+
+MANIFEST FILE (manifest.json)
+-------------------------------
+
+TOP-LEVEL FIELDS:
+- "study" - Study name (uses underscores for whitespace in data files)
+- "source" - Custom identifier for data origin; must be unique within study
+- "data" - Array of file objects
+- "edc_matching" - Optional event/form matching configuration
+- "codelists" - Optional codelist definitions
+- "strict_import" - Boolean to restrict ingestion to defined items only
+- "blinded" - Boolean for source-level restriction
+
+FILE-LEVEL FIELDS (within data array):
+- "filename" - CSV name with extension
+- "study", "site", "subject", "event" - Column mappings
+- "form", "itemgroup" - Optional form/item group column mappings
+- "formsequence", "itemgroupsequence" - Sequence columns
+- "rowid" - Legacy field (21R2 and earlier)
+- "groupid", "distinctid", "rowexternalid" - 21R3+ row identification
+- "row_blinded" - Column indicating row restriction
+- "blinded" - File-level restriction flag
+- "items" - Item metadata object
+- "form_label" - Form label overrides
+
+Example Manifest Structure:
+{
+  "study": "StudyName",
+  "source": "SourceIdentifier",
+  "data": [
+    {
+      "filename": "FormName.csv",
+      "study": "column_name",
+      "site": "column_name",
+      "subject": "column_name",
+      "event": "column_name"
+    }
+  ]
+}
+
+Manifest Filename Requirement: Case-sensitive "manifest.json" only; other filenames are rejected.
+
+ITEM CONFIGURATION: DATA TYPES WITH ALL PROPERTIES
+------------------------------------------------------
+
+| Type       | Properties                              | Default Values                    | Examples                    |
+|------------|-----------------------------------------|-----------------------------------|-----------------------------|
+| text       | length                                  | length: 1500                      | "length": 3                 |
+| integer    | min, max                                | (none)                            | "min": 1, "max": 1000       |
+| float      | length, precision, min, max             | precision: 5                      | "precision": 2              |
+| date       | format                                  | format: "yyyy-MM-dd"              | "format": "ddMMMyyyy"       |
+| datetime   | format                                  | format: "yyyy-MM-dd HH:mm"       | Combines date + time         |
+| time       | format                                  | format: "HH:mm"                   | "HH:mm:ss"                  |
+| boolean    | (none)                                  | Accepts true/false, yes/no, 1/0  |                              |
+| codelist   | codelist (references name)              | (none)                            | "codelist": "SEX"           |
+
+Item Metadata Optional Fields (all types):
+- "name_override" - Alphanumeric, dashes, underscores only; no whitespace
+- "label" - Display label; defaults to item name if omitted
+- "blinded" - Boolean for item-level restriction
+
+ZIP PACKAGE ASSEMBLY
+----------------------
+Requirements:
+- No folders inside ZIP
+- All files at same level
+- Manifest.json at root level
+- File naming recommendation: StudyName_Source_datetime.zip
+
+IMPORT METHODS
+----------------
+
+METHOD 1: FTP CLIENT UPLOAD
+
+Configuration:
+- Protocol: FTP with explicit TLS encryption (FTPS)
+- Port: 21 (default; typically not added)
+- Host: {DNS}.veevavault.com (e.g., "veepharm.veevavault.com")
+- User: {DNS}.veevavault.com+{USERNAME} (e.g., "veepharm.veevavault.com+tchung@veepharm.com")
+- Password: Standard vault login password
+- Login Type: Normal
+- Transfer File Type: Binary
+- Timeout: Increase to 180 seconds for large file uploads
+
+Upload Directory: /workbench
+
+Directory Structure:
+- Successful imports: workbench/_processed/{study}/{source} (with appended timestamp)
+- Failed imports: workbench/_error
+
+METHOD 2: CDB PACKAGE LOADER (UI)
+
+Steps:
+1. Click "Upload Data Packages" in top navigation OR "Package Loader" in Navigation Drawer
+2. Drag/drop ZIP file into designated area
+3. Remove files using X button if needed
+4. Click "Upload"
+
+Limitations:
+- Maximum 10 packages per upload
+- 200 MB file size limit per file
+
+IMPORT PROCESSING
+-------------------
+
+SUCCESSFUL IMPORT ACTIONS:
+- Creates all definition records and relationships
+- Sets Source field on imported records
+- Creates Core Listing for each unique Form
+- Moves file to workbench/_processed/{study}/{source} with timestamp appended
+- Sends email notification to uploader and Source subscribers
+
+FAILED IMPORT ACTIONS:
+- Appends timestamp to filename
+- Moves file to workbench/_error
+- Creates error log: <datetime>_<packagename>_errors.csv
+- Error limit: Captures up to 10,000 errors/warnings maximum
+
+IMPORT APPROVAL WORKFLOW
+--------------------------
+
+PAUSED STATUS TRIGGERS:
+- Manifest changes
+- CSV file structure changes
+- Blinding level changes
+- Package/file level changes
+
+First Package Behavior: For the first uploaded package in a new Source, CDB automatically applies the Paused status, and a user must approve or reject that first package before any data from that Source appears in the system.
+
+TO APPROVE A PACKAGE:
+1. Navigate to source
+2. Filter by "Pending Approvals"
+3. Select "View Package Details" from package menu
+4. Click "Differences" tab to review changes
+5. Review changes displayed
+6. Click "Approve Package"
+7. Optional: Enter reason
+8. Click "Approve"
+
+TO REJECT A PACKAGE:
+1. Navigate to source
+2. Filter by "Pending Approvals"
+3. Select "View Package Details" from package menu
+4. Click "Differences" tab
+5. Review changes
+6. Click "Reject Package"
+7. Optional: Enter reason
+8. Click "Reject"
+9. Confirm in dialog
+
+Associated Objects Tab: Shows impacted Export Definitions, Listings, and Views; orange circle badge indicates changed forms.
+
+Queue Behavior: Only last queued package processes after paused package resolution; intermediate packages are skipped.
+
+AUTOMATIC REPROCESSING
+------------------------
+Workbench automatically reprocesses packages 24 hours after import if they contain ONLY these recoverable warnings:
+- D-002: Site not found
+- D-003: Subject not found
+- D-004: Event not found
+
+Limitation: Only for production environments (not TST, TRN, VAL).
+
+ERROR CODES
+-------------
+Known Error/Warning Codes:
+- D-002: Site not found (recoverable; triggers auto-reprocess in 24 hours)
+- D-003: Subject not found (recoverable; triggers auto-reprocess)
+- D-004: Event not found (recoverable; triggers auto-reprocess)
+- D-012: Time format pattern used for date type (or vice versa)
+
+COMPLETE LIST OF IMPORT STATUSES
+-----------------------------------
+
+| Status                              | Description                                                                                                      |
+|-------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| Queued                              | Waiting in processing queue                                                                                       |
+| Paused                              | Changes detected; awaiting approval/rejection                                                                     |
+| Approved                            | Change approved; ready for import                                                                                 |
+| Rejected                            | Change rejected                                                                                                   |
+| Skipped                             | Not imported; newer package processed first                                                                       |
+| In Progress                         | Processing begun                                                                                                  |
+| In Progress (with warnings)         | Processing ongoing with warnings                                                                                  |
+| Error                               | Import failed                                                                                                     |
+| Complete                            | Successfully imported                                                                                             |
+| Complete (with warnings)            | Success with warnings                                                                                             |
+| Not Imported                        | Replaced by newer package                                                                                         |
+| Reprocess in Progress               | Automatic reprocessing begun                                                                                      |
+| Reprocessed Complete                | Reprocessing successful                                                                                           |
+| Reprocessed Complete (with warnings)| Reprocessing successful with warnings                                                                             |
+| Reprocessed Error                   | Reprocessing failed                                                                                               |
+
+EVENT MATCHING CONFIGURATION (edc_matching)
+----------------------------------------------
+
+DEFAULT BEHAVIOR (when omitted):
+{
+  "edc_matching": {
+    "event": {
+      "target": ["name"],
+      "generate": true
+    }
+  }
+}
+Matches Event Name; creates new Events if no EDC match found.
+
+MATCH ON EXTERNAL ID:
+{
+  "edc_matching": {
+    "event": {
+      "target": ["external_id"]
+    }
+  }
+}
+
+SET DEFAULT EVENT (package-level):
+{
+  "edc_matching": {
+    "event": {
+      "default": "treatment_visit"
+    }
+  }
+}
+
+IGNORE UNMATCHED EVENTS (fail import if no match):
+{
+  "edc_matching": {
+    "event": {
+      "target": ["external_id"],
+      "generate": false
+    }
+  }
+}
+
+CREATE EVENTS OUTSIDE EDC SCHEDULE:
+{
+  "edc_matching": {
+    "event": false
+  }
+}
+
+Repeating Event Groups: System appends sequence number to external ID for matching.
+
+DATA RESTRICTION (BLINDING) CONFIGURATIONS
+----------------------------------------------
+
+ITEM-LEVEL RESTRICTION:
+"items": {
+  "itemname": {
+    "type": "text",
+    "blinded": true
+  }
+}
+
+ROW-LEVEL RESTRICTION:
+"row_blinded": "column_id"
+
+FILE-LEVEL RESTRICTION:
+"blinded": true  (within the file entry in data array)
+
+SOURCE-LEVEL RESTRICTION:
+"source": "Labs",
+"blinded": true  (at package level)
+
+BLINDED USER RESTRICTIONS (without Restricted Data Access permission):
+- Restricted Item columns excluded from CQL projection
+- Derived columns referencing restricted items excluded
+- SHOW/DESCRIBE operations don't return restricted items
+- Entire rows excluded if row-level blinded
+- File headers only (no item columns) if file-level blinded
+- All source items/columns hidden if source-level blinded
+- Default @HDR columns remain visible in all cases
+
+VIEWING IMPORTED DATA
+-----------------------
+Automatic Listing Creation: CDB generates Core Listing for each unique Form.
+Default CQL Query: SELECT @HDR, * from source.filename
+Definition Records Created:
+- Form Definition (named after CSV filename)
+- Item Group Definition (prepended with "ig_" prefix)
+Incremental Ingestion Display: UI shows most recent third-party data package plus all packages from last 30 days.
+
+VIEWING & MANAGING IMPORTS
+-----------------------------
+
+IMPORT PAGE DISPLAY - Primary Source Section Shows:
+- Import Summary download link
+- Exported Date
+- Imported Date
+- Last Design Change timestamp
+- Form Record Count
+- Forms Impacted count
+
+PACKAGE DETAILS PANEL TABS:
+- Differences: Changes between current/previous packages
+- Associated Objects: Export Definitions, Listings, Views potentially impacted
+- Issues: Error/warning log
+
+DOWNLOADING OPTIONS:
+
+Download Import Package:
+1. Navigate to Import > Study
+2. Locate Source in list
+3. Click "Packages"
+4. Click Package link to download ZIP
+
+Download Logs:
+1. Navigate to Import > Source > Packages
+2. Locate package
+3. Select "Download Logs" from Package menu
+
+SPECIAL HANDLING NOTES & WARNINGS
+------------------------------------
+- Hyphen Types: Only "Hyphen Minus" (standard keyboard hyphen) supported; Unicode Hyphens cause import failure.
+- Column Naming Warnings: Don't use "Studyname," "Sitename," or "Subjectname" as headers -- causes export generation errors.
+- Whitespace in Study Names: Use whitespace in manifest file; replace with underscores (_) in CSV files.
+- Item Limit: Maximum 410 item columns per listing.
+- Strict Import: Add "strict_import": true to manifest to restrict ingestion to defined items only.
+- Case Sensitivity: Column names are case-sensitive; must match manifest exactly.
+- Form Sequence Legacy Note: 20R1 renamed "sequence" to "formsequence"; old name supported until 20R2 (August 2020).
+- Error Log Limit: Captures up to 10,000 errors/warnings; stops recording after threshold.
+- Auto-swap Requirement: For an import package to move into the Complete import status, a Workbench user in your Study must open a listing. Otherwise, the import stays in the In Progress status. If your Study has the auto swap feature enabled, this isn't required.
+
+NAVIGATION PATHS
+------------------
+- Main: Welcome > Monitors & Data Managers > CDB > Import
+- Package Loader: Top navigation "Upload Data Packages" OR Navigation Drawer > "Package Loader"
+- FTP Directory: /workbench/ (user directory)
+- Processed Files: workbench/_processed/{study}/{source}/
+- Error Files: workbench/_error/
+
+=== END PAGE: Importing Third Party Data ===
+
+
+================================================================================
+=== PAGE: OpenEDC: Third Party EDC Studies ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/open-edc/
+
+OVERVIEW
+--------
+The system enables CDB utilization for third-party EDC application data without requiring data collection or study design in Veeva EDC. Veeva EDC remains the user management platform. There is no information that is sent from Veeva EDC to CDB (for example, there is no Workbench Export job). CDB still uses Veeva EDC for user management. CDB makes API calls to check that your Study exists and to check if a user has permission to a Study as needed.
+
+PREREQUISITES & SETUP
+-----------------------
+
+Feature Enablement:
+Contact your Veeva representative to enable the OpenEDC feature for your vault.
+
+Configuration Requirements:
+1. Create a Study record in Veeva EDC using the External study type
+2. Create users and assign roles through Clinical Data to enable CDB access
+3. No data collection or study design occurs in Veeva EDC; it functions only for user management
+
+Note: The documentation references learning to "create a Study with the External type" via a link to study designer documentation.
+
+REQUIRED PERMISSIONS
+----------------------
+
+Standard Roles with Default Access:
+- CDMS Lead Data Manager
+- CDMS Super User
+
+Required Permissions (for custom roles):
+
+| Permission              | Type                       | Description                                                                                                           |
+|------------------------|----------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| Workbench Tab          | Controls Standard Tab      | Ability to access and use the Data Workbench application, via the Workbench tab                                       |
+| API Access             | Functional Permission      | Ability to access and use the Vault EDC API. (This permission is also required to use CDB.)                           |
+| View Import            | Functional Permission      | Ability to access the Import page                                                                                      |
+| Approve Import         | Functional Permission      | Ability to approve or reject an import package that contains configuration changes                                     |
+| Download Import Package| Functional Permission      | Ability to download import packages                                                                                    |
+| Manage Sources         | Functional Permission      | Ability to view and manage Sources from the import of third party data in CDB                                          |
+| Restricted Data Access | Conditional                | Required only if Study contains restricted data                                                                        |
+
+IMPORT CONFIGURATION (MANIFEST.JSON)
+---------------------------------------
+
+Required Manifest Structure:
+{
+  "study": "studyName",
+  "source": "External_EDC",
+  "primary_source": true
+}
+
+Primary Source Setting: Setting primary_source to true indicates that the import package is the primary source for the Study.
+
+Manifest Builder Alternative: To do this in the CDB Manifest Builder, select the Primary Source checkbox.
+
+Import Process: Importing data for OpenEDC works in the same way as importing any third party data into CDB.
+
+SITES & SUBJECTS HANDLING
+----------------------------
+CDB uses the Site and Subject columns in your import CSVs to create Sites. Because CDB only has the data in these files to create Sites from, only @HDR.Site.Name and @HDR.Subject.Name are available for @HDR context.
+
+UNSUPPORTED FEATURES (COMPLETE LIST)
+---------------------------------------
+
+1. Unit Codelists: CDB doesn't support Unit Codelists. Use separate data columns for coded/decoded values instead. Note: Non-unit codelists ARE supported through standard import processes.
+
+2. Labels: Only Forms and Items labels are supported. Event and Item Group labels require separate columns.
+
+3. Key Mappings: CDB doesn't support the import of key mappings for the primary source in an OpenEDC study. However, third-party data sources CAN use key mappings.
+
+4. Protocol Deviations: CDB doesn't support the creation of Protocol Deviations in OpenEDC studies. This requires Veeva EDC study design configuration.
+
+5. Clean Patient Tracker: Not offered in OpenEDC studies.
+
+6. Study File Format (SFF) API: SFF does not support OpenEDC studies. It does support third-party studies with existing EDC data.
+
+CRITICAL WARNINGS & CONSTRAINTS
+----------------------------------
+- Primary Source Conflict: Veeva EDC always acts as the Primary Source for its studies. If you try to import a 3PD package as the Primary Source for an EDC study, the system blocks the import and generates a P-030 error.
+- No Data Flow from EDC: There is no information that is sent from Veeva EDC to CDB (for example, there is no Workbench Export job).
+- EDC Dependency for User Management: CDB still uses Veeva EDC for user management and CDB makes API calls to check that your Study exists and to check if a user has permission to a Study as needed.
+- Limited Header Data: Only @HDR.Site.Name and @HDR.Subject.Name are available for @HDR context (limited header data compared to EDC studies).
+
+=== END PAGE: OpenEDC Third Party EDC Studies ===
+
+
+================================================================================
+=== PAGE: Importing Reference Data ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/importing-reference-data/
+
+OVERVIEW
+--------
+Reference data is non-clinical data imported through "reference objects" into CDB (Clinical DataBase). These objects function similarly to forms but allow users to define relationships to header and form data during ingestion rather than having predefined relationships. Reference objects lack standard attributes like Name or CreatedDate.
+
+PREREQUISITES
+---------------
+
+Configuration Requirements:
+- Create a Study, Study Country, and Study Sites
+- Create and publish Casebook Definition with design records and study schedule
+- Create Casebook records for each Subject
+
+Data Prerequisite: For CDB to ingest reference data and validate it, clinical data from the related forms must either already exist in CDB or it must be imported in the same upload package as the reference data.
+
+Required Permissions:
+- Standard role: CDMS Lead Data Manager (grants by default)
+- View Import (functional permission)
+- API Access (functional permission)
+- Approve Import (functional permission)
+- Download Import Package (functional permission)
+- Restricted Data Access (if study contains restricted data)
+
+REFERENCE OBJECT SPECIFICATIONS
+----------------------------------
+- Maximum keys per reference object: 4 (four)
+- Key uniqueness requirement: Key or key combinations must be unique across entire dataset
+- Maximum item columns: 35 per reference data import file
+- Reference objects cannot be repeating
+- Reference objects lack standard attributes like Name or CreatedDate
+- Reference objects relate to single form or header only
+- Always joined as left outer join
+- Cannot use advanced joins with reference data
+- Don't support attributes like @Form or @ItemGroup
+
+CSV Requirements:
+- One column per data item
+- Column header becomes Item name
+- No whitespace in column headers
+- No folder structure in ZIP
+
+Study Name Handling:
+- Use exact whitespace in manifest
+- Replace whitespace with underscore (_) in data filenames
+
+MANIFEST FILE STRUCTURE (reference_manifest.json)
+----------------------------------------------------
+
+Filename Requirement: Must be named "reference_manifest.json" (exact filename, case-sensitive).
+
+Complete Structure Example:
+{
+  "reference_data": [
+    {
+      "filename": "MedDRA.csv",
+      "reference_object_name": "MedDRA_Query_List",
+      "related": [
+        {
+          "related_form": "AE",
+          "related_itemgroup": "ae_itemgroup",
+          "related_item": "AETERM",
+          "related_item_function": {
+            "name": "CODEDCODE",
+            "argument": ["LLTCD"]
+          },
+          "related_key": "AELLTCD"
+        }
+      ],
+      "items": {
+        "LIST_CODE": "text",
+        "LIST_ID": "integer"
+      }
+    }
+  ]
+}
+
+FIELD DEFINITIONS TABLE:
+
+| Parent          | Field                   | Required | Purpose                                                              |
+|----------------|-------------------------|----------|----------------------------------------------------------------------|
+| reference_data | filename                | Yes      | CSV filename containing reference data                                |
+| reference_data | reference_object_name   | No       | CDB table name (defaults to filename if omitted)                      |
+| reference_data | related                 | Yes      | Defines key relationships to clinical data                            |
+| related        | related_form_source     | No       | Source name for related form                                          |
+| related        | related_form            | Yes*     | Form name (*not required if relating to @HDR)                         |
+| related        | related_itemgroup       | Yes*     | Item group name (*only for forms)                                     |
+| related        | related_item            | Yes      | Item in form or header being related to                               |
+| related        | related_item_function   | No       | CQL function to apply                                                 |
+| related        | related_key             | Yes      | Key column name in reference data                                     |
+| reference_data | items                   | Yes      | Data type definitions for columns                                     |
+
+related_item_function Details:
+- Requires two attributes: "name" (CQL function) and "argument" (array of arguments)
+- Output data type must match the related_key data type
+
+DATA TYPES WITH EXACT FORMAT PATTERNS
+-----------------------------------------
+
+Supported Types: text, integer, date, datetime
+
+TEXT Properties:
+- length (optional constraint)
+
+INTEGER Properties:
+- min (minimum value)
+- max (maximum value)
+
+DATE FORMATS (33 valid patterns):
+dd MM yy, dd MM yyyy, dd MMM yyyy, dd-MM-yy, dd-MM-yyyy, dd-MMM-yyyy,
+dd.MM.yy, dd.MM.yyyy, dd/MM/yy, dd/MM/yyyy, ddMMMyyyy, ddMMyy, ddMMyyyy,
+MM/dd/yy, MM/dd/yyyy, MMddyy, MMddyyyy, MMM dd yyyy, MMM/dd/yyyy,
+MMMddyyyy, yy-MM-dd, yy/MM/dd, yyyy MM dd, yyyy-MM-dd, yyyy.dd.MM,
+yyyy.MM.dd, yyyy/MM/dd, yyyyMMdd, dd/MMM/yy, dd-MMM-yy, ddMMMyy, dd MMM yy
+
+DATETIME FORMATS (5 valid patterns):
+dd/MM/yyyy HH:mm, MM/dd/yyyy HH:mm, yyyy-MM-ddTHH:mm:ss+HH:mm,
+yyyy-MM-ddTHH:mm:ssZ, yyyyMMddTHH:mm:ssZ
+
+CQL QUERY EXAMPLES FOR REFERENCE DATA
+-----------------------------------------
+
+Basic Selection:
+  select * from Reference_Object_Name
+
+List All Reference Objects:
+  SHOW Reference
+
+Describe Reference Object Items:
+  DESCRIBE Reference <Reference_Object_Name>
+
+View Key Relationships:
+  ReferenceRelations <Reference_Object_Name>
+
+Key Matching Function:
+  KEYMATCH(form_name, reference_object)
+  Returns "true" if match exists between related_item and related_key; otherwise "false".
+
+REFERENCE OBJECTS VS. FORMS COMPARISON
+-----------------------------------------
+
+| Aspect                        | Reference Objects                                     | Forms                              |
+|------------------------------|-------------------------------------------------------|------------------------------------|
+| Relationship definition       | User-defined during ingestion                         | Predefined to Study, Site, Event   |
+| Attributes                    | None (@Form/@ItemGroup not supported)                 | Have Name, CreatedDate, etc.       |
+| Attributes as @Form/@ItemGroup| Not available                                         | Available                          |
+| Repetition                    | Cannot repeat                                         | Can repeat                         |
+| Join type                     | Always left outer join                                | N/A                                |
+| Advanced joins                | Not supported                                         | Supported                          |
+| Related forms in CQL          | Must relate to at least one form in selection         | N/A                                |
+| Header relationships          | Automatic (no CQL specification needed)               | N/A                                |
+
+IMPORT PROCESS
+----------------
+
+PREPARATION:
+1. Create study, study country, and study sites
+2. Create and publish casebook definition with complete design definition records and study schedule
+3. Create casebook records for each subject
+
+FILE CREATION:
+1. Prepare reference data CSV with column headers (no whitespace in headers)
+2. Create reference_manifest.json with study name and source definitions
+3. Bundle into ZIP file with manifest and CSV at same level (no subdirectories)
+
+UPLOAD METHODS:
+
+FTP Client Approach:
+- Upload ZIP to "workbench" directory on FTP staging server
+- CDB automatically imports and transforms
+
+CDB Package Loader Approach:
+- Access from top navigation bar or Navigation Drawer in Workbench
+- Upload ZIP via UI interface
+
+POST-IMPORT ACTIONS:
+- CDB creates all reference object records
+- Automatically sets Source field value from manifest
+- Moves ZIP from "workbench" to "workbench/_processed/{study}/{source}" with appended date/time
+- Sends email notification to importer and subscribed users
+- For complete status: user must open listing or study must have auto-swap enabled
+
+AUTOMATIC REPROCESSING
+------------------------
+Workbench automatically reprocesses production third-party data packages 24 hours after import/last reprocess containing these recoverable codes only:
+- D-002: Site not found
+- D-003: Subject not found
+- D-004: Event not found
+
+Reprocessing Criteria:
+- Only production environments (not TST, TRN, VAL)
+- Only when matches to Primary Source are missing
+- Other warning/error codes don't reprocess (require manual intervention)
+
+IMPORT STATUS TYPES
+---------------------
+
+| Status                              | Meaning                                           |
+|-------------------------------------|---------------------------------------------------|
+| In Progress                         | Process begun; no errors/warnings identified      |
+| In Progress (with warnings)         | Ongoing with identified warnings                  |
+| Error                               | Failed due to one or more errors                  |
+| Complete                            | Successful with no errors/warnings                |
+| Complete (with warnings)            | Successful but warnings present                   |
+| Reprocess in Progress               | Reprocessing started                              |
+| Reprocessed Complete                | Reprocessing finished clean                       |
+| Reprocessed Complete (with warnings)| Reprocessing finished with warnings               |
+| Reprocessed Error                   | Reprocessing failed                               |
+
+Completion Requirement: For an import package to move into the Complete import status, a Workbench user in your Study must open a listing (unless auto-swap enabled).
+
+SUPPORTED CQL FUNCTIONS FOR REFERENCE DATA
+----------------------------------------------
+
+Supported Text Functions: CONCAT, LENGTH, TRIM, LTRIM, RTRIM, UPPER, LOWER, LEFT, RIGHT
+
+Supported Date Functions: ADDDATE, SUBDATE, DATEDIFF, DATE_FORMAT, SITENORMALIZEDDATE, RAWDATE, SDTMDATEFORMAT, STR_TO_DATE, CURDATE, NOW, YEAR, MONTH, WEEK, DAY, HOUR, MINUTE, SECOND, LAST_DAY
+
+UNSUPPORTED CQL Functions for Reference Data:
+- FROZEN
+- ILB
+- LABEL
+- LASTCODED
+- LASTMODIFIEDDATE
+- LOCKED
+- SIGNED
+- STATUS
+
+NOTES, WARNINGS & TIPS
+-------------------------
+- Data Prerequisite: For CDB to ingest reference data and validate it, clinical data from the related forms must either already exist in CDB or it must be imported in the same upload package as the reference data.
+- Download Permissions: Users without Restricted Data Access can download issue log only. Users with Restricted Data Access can download packages with blinded data.
+- Availability Note: Clinical DataBase (CDB) is only available to CDB license holders. Contact your Veeva Services representative for details.
+- Source Field: Custom-defined identifier, must be unique within study, applied to all imported records, stored in Workbench for CQL filtering.
+
+=== END PAGE: Importing Reference Data ===
+
+================================================================================
+=== PAGE: Export Notifications ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/export-notifications/
+
+OVERVIEW
+--------
+Users can receive notifications about export packages. For example, they can choose to receive an email when a package fails to generate or delivery to an FTP destination fails.
+
+An administrator with View Admin permission can subscribe users to different status notifications through Admin > Export Notifications.
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Roles:
+- Users with standard CDMS User Administrator or CDMS Super User study roles can perform these actions.
+- Custom Study Roles require the permissions listed below.
+- If your Study contains restricted data, you need Restricted Data Access permission.
+
+Required Permissions Table:
+| Type                    | Permission Label | Description                                              |
+|-------------------------|-----------------|----------------------------------------------------------|
+| Functional Permission   | View Admin      | Ability to access the Admin page                         |
+| Controls - Standard Tab | Workbench Tab   | Access and use Data Workbench application                |
+
+AVAILABLE STATUSES FOR NOTIFICATIONS
+--------------------------------------
+- Package Complete
+- Package Error
+- Package Delivered
+- Package Delivery Failed
+- All Statuses (receives notifications for all statuses)
+
+HOW TO ACCESS EXPORT NOTIFICATIONS
+------------------------------------
+1. Navigate to the Admin area from the Navigation Drawer after selecting your Study, or from the Study menu on the Studies page.
+2. Click "Export Notifications" in the header to open that subtab.
+
+HOW TO ADD A USER SUBSCRIPTION
+-------------------------------
+Subscriber Limit: Up to twenty (20) users can subscribe to a Status.
+
+Steps:
+1. Navigate to Export Notifications.
+2. Locate the Status to subscribe the user to.
+3. Click "Add/Edit".
+4. Enter the user's Email in the "Add email" field (use email address, not Vault username).
+5. Click "Add" or press Enter.
+6. Click anywhere else on the page to close.
+
+ERROR MESSAGES WHEN SUBSCRIBING
+--------------------------------
+| Error Message                                          | Explanation                                                         |
+|--------------------------------------------------------|---------------------------------------------------------------------|
+| "Failed to subscribe: invalid email '[email]'"         | Email format is invalid; use format: address@domain.com             |
+| "Failed to subscribe: email already subscribed '[email]'" | Email is already subscribed to this Status                       |
+
+HOW TO REMOVE A USER SUBSCRIPTION
+-----------------------------------
+1. Navigate to Export Notifications.
+2. Locate the Status to remove the user from.
+3. Click "Add/Edit".
+4. Find the user's Email in the list.
+5. Click "Delete" for that user.
+6. Click "Close".
+
+NOTIFICATION MESSAGES BY STATUS
+---------------------------------
+| Status           | Message                                                                                          |
+|------------------|--------------------------------------------------------------------------------------------------|
+| Complete         | "Export package has successfully generated."                                                      |
+| Error            | "Package failed to generate due to an error with the package. Please see log for issues."        |
+| Delivery Failed  | "Package successfully generated but failed to deliver."                                          |
+| Delivered        | "Package successfully generated and delivered."                                                   |
+
+=== END PAGE: Export Notifications ===
+
+
+================================================================================
+=== PAGE: Scheduling Delivery of the Progress Report ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/schedule-progress-report/
+
+OVERVIEW
+--------
+This page explains how to configure recurring delivery of a progress report to designated email addresses within Veeva Clinical Data Management System (CDMS).
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Roles:
+- Standard CDMS Super User study role
+- Standard CDMS User Administrator study role
+- Custom Study Role with specific permissions granted
+
+Required Permissions Table:
+| Type                    | Permission Label | Function                                                                    |
+|-------------------------|-----------------|-----------------------------------------------------------------------------|
+| Functional Permission   | Workbench Tab   | Ability to access and use the Data Workbench application, via the Workbench tab |
+| Functional Permission   | View Admin      | Ability to access the Admin page                                            |
+
+Additional requirement: If the study contains restricted data, users must possess the Restricted Data Access permission to view it.
+
+STEP-BY-STEP INSTRUCTIONS FOR INITIAL SCHEDULE SETUP
+------------------------------------------------------
+1. Navigate to the Admin page.
+2. Select "Schedule Progress Report" from the Admin menu.
+3. Click the "Edit" button.
+4. Enable the "Schedule" checkbox.
+5. Select a start date and time (expressed in UTC) for the first export.
+6. Choose recurrence interval: Daily, Weekly, or Monthly.
+7. In the Delivery field, enter one or more emails (comma-separated).
+8. Click "Save".
+
+Important note on timing: "Workbench will then generate future export packages after the chosen interval has passed."
+
+HOW TO MODIFY EXISTING SCHEDULES
+----------------------------------
+1. Navigate to Admin page.
+2. Select "Schedule Progress Report" from the Dashboard menu.
+3. Click "Edit".
+4. Adjust Schedule and Delivery fields as needed.
+5. Click "Save".
+
+HOW TO DISABLE SCHEDULED REPORTS
+----------------------------------
+1. Navigate to Admin page.
+2. Select "Schedule Progress Report" from Dashboard menu.
+3. Click "Edit".
+4. Clear (uncheck) the "Schedule" checkbox.
+5. Click "Save".
+
+Key note: "Reports won't be delivered until you restart the schedule."
+
+=== END PAGE: Scheduling Delivery of the Progress Report ===
+
+
+================================================================================
+=== PAGE: Downloading Log Files (Admin Logs) ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/admin-logs/
+
+OVERVIEW
+--------
+CDB provides access to specific log files through the Admin area, including the "Object Summary" and "Deletion Log."
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Security Profile: Vault Owner or custom Study Role with the following permissions:
+
+| Type                    | Permission Label | Function                                                                    |
+|-------------------------|-----------------|-----------------------------------------------------------------------------|
+| Functional Permission   | View Admin      | Access the Admin page                                                       |
+| Standard Tab            | Workbench Tab   | Ability to access and use the Data Workbench application, via the Workbench tab |
+
+Additional Requirement: For studies with restricted data, users need the Restricted Data Access permission.
+
+ACCESSING THE ADMIN AREA
+--------------------------
+Users can reach the Admin section via:
+- Navigation Drawer (hamburger menu) after selecting a Study
+- Study menu on the Studies page
+
+The Admin area defaults to the User page; the Admin menu remains accessible from any Admin page.
+
+OBJECT SUMMARY LOG
+--------------------
+Format: CSV file within a ZIP archive
+Contents: Lists details about approval and deployment of Listings and Views
+
+All Columns (30):
+1. Vault ID
+2. Study Name Type
+3. Reviewable
+4. Access
+5. Object Name
+6. Category
+7. Source
+8. Object Short Title
+9. Description
+10. Objective
+11. CQL Syntax
+12. Created by
+13. Created on
+14. Last Modified by
+15. Last Modified on
+16. Last Modified in
+17. Approved by
+18. Approved on
+19. Approved Comments
+20. Deployed by
+21. Deployed on
+22. Deployed Comments
+23. Cloned From
+24. Clone Modified
+25. CDB Object
+26. GUID
+27. CDB Object ID
+28. CDB Source Object ID
+29. Check Action
+30. Check Message
+
+Download Steps:
+1. Navigate to Admin area.
+2. Select "Download Object Summary" from Admin menu.
+3. Save the ZIP file.
+4. Extract contents.
+5. Review CSV files in preferred application.
+
+DELETION LOG
+--------------
+Format: Single CSV file
+Purpose: Acts as an audit trail for object deletions, recording deletion events and user-provided reasons.
+
+All Columns (35):
+1. Vault Id
+2. Study Name
+3. Type
+4. Reviewable
+5. Access
+6. Object Name
+7. Category
+8. Source
+9. Object
+10. Short Title
+11. Description
+12. Objective
+13. CQL Syntax
+14. Created By
+15. Created on
+16. Last Modified by
+17. Last Modified on
+18. Last Modified in
+19. Current Status
+20. Approved by
+21. Approved on
+22. Approved Comments
+23. Deployed by
+24. Deployed on
+25. Deployed Comments
+26. Deleted by
+27. Deleted on
+28. Deleted Comments
+29. Cloned From
+30. Clone Modified
+31. CDB Object
+32. GUID
+33. CDB Source Object ID
+34. Check Action
+35. Check Message
+
+Download Steps:
+1. Navigate to Admin area.
+2. Select "Download Object Summary" from Admin menu (same menu action for both logs).
+3. Save the CSV file.
+4. Review in preferred application.
+
+=== END PAGE: Downloading Log Files ===
+
+
+================================================================================
+=== PAGE: Inactive Studies ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/inactive-studies/
+
+OVERVIEW
+--------
+When incremental import is disabled for a Study, the Study will be made Inactive (formerly known as Archived) in CDB. Studies can also be manually inactivated from the Studies list. Upon inactivation, jobs that refresh Review Listings, the Clean Patient Tracker, and process the Direct Data API package are halted.
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Study Role: CDMS Lead Data Manager or custom role with specified permissions.
+
+Required Permissions Table:
+| Type                    | Permission Label | Function                                                                    |
+|-------------------------|-----------------|-----------------------------------------------------------------------------|
+| Standard Tab            | Workbench Tab   | Ability to access and use the Data Workbench application, via the Workbench tab |
+| Functional Permission   | View Admin      | Ability to access the Admin page                                            |
+
+Additional Requirement: Users viewing studies with restricted data must possess the Restricted Data Access permission.
+
+HOW TO INACTIVATE A STUDY
+---------------------------
+1. Navigate to Workbench > Studies.
+2. Locate the desired Study in the list.
+3. Hover over the Study Name to display the Study menu.
+4. From the Study menu, select "Inactivate Study".
+5. In the Inactivate Study confirmation dialog, click "OK".
+6. CDB inactivates the Study, moving it to the Inactive study listing and disabling associated jobs.
+
+HOW TO ACTIVATE A STUDY
+-------------------------
+1. Navigate to Workbench > Studies > Inactive.
+2. Locate the desired Study in the list.
+3. Hover over the Study Name to display the Study menu.
+4. From the Study menu, select "Activate Study".
+5. In the Activate Study confirmation dialog, click "OK".
+6. CDB activates the Study.
+
+DISABLED JOBS FOR INACTIVE STUDIES
+------------------------------------
+The following jobs are disabled when a study becomes inactive:
+- Incremental loads
+- Third party data reprocessing
+- OpenEDC data loading
+- Review listings
+- Review dashboards
+- Checks
+- Clean Patient Tracker
+
+=== END PAGE: Inactive Studies ===
+
+
+================================================================================
+=== PAGE: Configuring Core Data Listings ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/configuring-core-data-listings/
+
+OVERVIEW
+--------
+Core listings are out-of-the-box listings that correspond to each Form represented in the Study. This page explains how to configure core listings at a vault level.
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Roles: CDMS Super User study role or Vault Owner security profile.
+
+Required Permissions Table:
+| Type                    | Permission Label | Function                                                                    |
+|-------------------------|-----------------|-----------------------------------------------------------------------------|
+| Standard Tab            | Workbench Tab   | Ability to access and use the Data Workbench application, via the Workbench tab |
+| Functional Permission   | Configure CDB   | Ability to configure settings for Core Listings in Workbench                |
+
+Additional requirement: If your Study contains restricted data, you must have the Restricted Data Access permission to view it.
+
+ACCESS METHOD
+--------------
+Navigate via the Navigation Drawer to reach the Configurations area within CDB Workbench.
+
+STEP 1: DEFINE HEADER COLUMNS
+-------------------------------
+This step allows selection of @HDR contextual properties that CQL automatically returns in each Core Listing.
+
+Default Selected Columns (8):
+- Study.Name
+- Site.Name
+- Site.PI
+- Event.Name
+- Event.Date
+- Event.Status
+- Subject.Name
+- Subject.Status
+
+Configuration Actions:
+1. Click Expand to show columns for each header context.
+2. Drag columns between Available Columns and Selected Columns sections.
+3. Drag entire header contexts to add all associated columns.
+4. Remove columns by dragging back or clicking Remove button.
+5. Reorder using Move Up and Move Down buttons.
+6. Click Next when complete.
+
+Note: "CDB will only include @HDR.EventGroup.SeqNbr in the listing output when the referenced Event Group is repeating."
+
+STEP 2: DEFINE CORE DEFAULT
+-----------------------------
+
+Define Core Formats:
+Select default formats for dates, datetimes, and times. All selected formats appear as separate columns:
+- Imputed: ITEM
+- Raw: ITEM_RAW
+- SDTM: ITEM_SDTM
+
+Define Inclusion - Included UOM Fields:
+Minimum one selection required. Options include:
+- Value: ITEM
+- Unit: ITEM_UOM
+- Translated Value: ITEM_TRANSLATED
+- Translated Unit: ITEM_UOM_TRANSLATED
+
+Define Inclusion - Included Codes, Decodes:
+Select Codes, Decodes, or both for codelist-type Items:
+- Codes: ITEM
+- Decodes: ITEM
+
+STATUS WORKFLOW & APPLICATION
+-------------------------------
+
+Mark as Ready:
+1. Select Ready from Status menu.
+2. Optionally enter Reason.
+3. Click Save.
+
+Return to Draft:
+1. Select Draft from Status menu.
+2. Optionally enter Reason.
+3. Click Save.
+
+Apply Configuration:
+1. Select Apply from Status menu.
+2. Optionally enter Reason.
+3. Click Save.
+
+Configuration moves to Applied status, updating all Core Listings vault-wide.
+Status progression: Draft -> Ready -> Applied
+
+RESET & LOGGING
+-----------------
+- Click "Reset Configurations" to restore default options.
+- Download configuration logs (CSV format) capturing: Vault ID, configuration values, Last Modified By user, timestamp, current status, and transition comments in reverse chronological order.
+
+=== END PAGE: Configuring Core Data Listings ===
+
+
+================================================================================
+=== PAGE: Mask Blinded Data ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/mask-blinded-data/
+
+OVERVIEW
+--------
+When you enable the Mask Blinded Data feature, you can define the display of blinded data through masking configuration. By default, blinded data won't display for users lacking Restricted Data Access permission.
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Required Roles: CDMS Lead Data Manager or CDMS Super User study roles.
+
+Required Permissions Table:
+| Type                    | Permission Label | Function                                                                    |
+|-------------------------|-----------------|-----------------------------------------------------------------------------|
+| Controls - Standard Tab | Workbench Tab   | Ability to access and use the Data Workbench application, via the Workbench tab |
+| Functional Permission   | Configure CDB   | Ability to configure settings for Core Listings in Workbench                |
+
+Additional requirement: If Study contains restricted data, users need Restricted Data Access permission to view it.
+
+ABOUT MASKING
+--------------
+Key Points:
+- Conditional Unblinding feature controls which cells are masked across all Studies.
+- Masked exports have character data type (reflected in manifest.json and SAS data type).
+- In the Workbench UI, masked items show "BLINDED" instead of the item value.
+
+HOW TO ENABLE MASK BLINDED DATA
+---------------------------------
+1. Open Workbench.
+2. Navigate to Configurations via Navigation Drawer.
+3. Click Mask Blinded Data to open configuration.
+4. Switch enablement toggle to On (enables feature and shows Define Masking Areas options).
+5. Select masking areas:
+   - Mask Blinded Data Globally: "Apply masking to blinded data in both the Workbench UI and in export packages"
+   - Mask Blinded Data in the UI: "Apply masking to blinded data in only the Workbench UI. With this option, there is no masking in export packages"
+   - Mask Blinded Data for Exports: "Apply masking only in export packages. With this option, there is no masking in the Workbench UI"
+6. Click Save.
+
+IMPORTANT NOTES
+-----------------
+- "Masking selections are reset upon disabling the feature." Previous configurations will not be retained if you disable and later re-enable masking.
+
+=== END PAGE: Mask Blinded Data ===
+
+
+================================================================================
+=== PAGE: Clinical Query Language (CQL) Reference ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/cql-reference/
+
+OVERVIEW
+--------
+CQL enables access, retrieval, and interaction with clinical data in Veeva Clinical DataBase (CDB). The language shares syntax elements with SQL but provides "a streamlined, clinical-focused syntax" specifically for EDC data queries.
+
+CORE QUERY STRUCTURE
+---------------------
+CQL queries require four components:
+1. PROJECTION - Specifies retrieved data elements via SELECT
+2. SELECTION - Identifies data tables via FROM clause
+3. FILTER - Optional WHERE clause for matching criteria
+4. ORDER - Optional ORDER BY clause for result sequencing
+
+SOURCE QUALIFIERS
+------------------
+CQL supports querying from multiple data sources using qualifiers:
+- EDC: "EDC.FormName" for Veeva EDC data
+- ThirdParty: References third-party data sources by name
+- Reference: Reference data objects accessible via SHOW Reference
+
+Forms can be qualified with source names (e.g., EDC.Demographics, LocalLabs.Hematology).
+
+SPECIAL CHARACTER HANDLING
+----------------------------
+Backticks enable querying of items/forms with special characters or reserved keywords:
+    SELECT * FROM `EDC`.`AE`
+
+CASE SENSITIVITY
+-----------------
+CQL is case-insensitive for keywords and object names; however, exact matching applies to values in filters.
+
+CLINICAL CONTEXT ELEMENTS
+---------------------------
+| Element     | Description                                    | Examples                          |
+|-------------|------------------------------------------------|-----------------------------------|
+| Study       | Predefined structure for clinical data collection | IMG-0314-A, TEL2019-1          |
+| Site        | Collection location                            | 101                               |
+| Country     | Site location                                  | USA, UK                           |
+| Subject     | Trial participant                              | 1001, 1002                        |
+| Event       | Collection point/visit                         | Enrollment Visit, Visit 1         |
+| Header      | Context of forms at collection point           | @HDR                              |
+| Form        | Data item collection                           | Vital Signs, Medical History      |
+| Data Item   | Specific elements                              | Date of Birth, Systolic BP        |
+| Properties  | Object attributes                              | Locked(Event 1), Item1.ID         |
+
+----------------------------------------------------------------------
+PROJECTION (SELECT)
+----------------------------------------------------------------------
+
+WILDCARDS:
+    SELECT *
+    FROM Demographics
+Returns all columns in layout order for specified forms.
+
+CONTEXT-QUALIFIED ASTERISK:
+    SELECT <Qualifier>.*
+    FROM <Form_Name>
+
+    SELECT Creation_Criteria.*
+    FROM Demographics
+Supported qualifiers: FORM and ITEMGROUP only.
+
+SPECIFIC DATA ITEMS:
+    SELECT Demographics.Subject_Date_of_Birth, Enrollment.Randomization_Number
+    FROM Demographics, Enrollment
+
+FUNCTIONS:
+    SELECT STATUS(Demographics.Subject_Date_of_Birth)
+    FROM Demographics
+
+DISTINCT:
+    SELECT DISTINCT Dosing.Dosage_Amount
+    FROM Dosing
+Note: "CDB won't display cell highlighting for listings where the CQL statement uses DISTINCT."
+
+ALIASES (AS):
+    SELECT Demographics.Subject_Date_of_Birth as DOB,
+           Enrollment.Randomization_Number_from_IRT as ID
+    FROM Demographics, Enrollment
+
+----------------------------------------------------------------------
+HEADER VARIABLES (@HDR)
+----------------------------------------------------------------------
+
+@HDR Usage:
+    SELECT @HDR, <Qualifier>.<DataItem>
+    FROM <Form_Name>
+
+    SELECT @HDR.SITE, *
+    FROM Dosing
+
+HEADER SUMMARIES:
+Available contexts:
+- @HDR.Study
+- @HDR.Site
+- @HDR.Subject
+- @HDR.Event
+- @HDR.EventGroup (no summary in current release)
+
+HEADER DETAIL PROPERTIES:
+
+@HDR.Study Properties:
+ID, Name, Label, Phase, LastModifiedDate, Status, Locked, OID, ExternalID
+
+@HDR.Site Properties:
+ID, Name, Number, LastModifiedDate, PI, Country, CountryName, Timezone, Status, OID, ExternalID
+
+@HDR.Subject Properties:
+ID, Name, LastModifiedDate, WithdrawnDate, Key, Status, ExternalID, Arm, Cohort, Substudy, EndOfStudyDate, EndOfTreatmentDate, EnrolledDate, InitialConsentDate, LostToFollowUpDate, RandomizedDate, ScreenedDate, ScreenFailedDate, StartedFollowUpDate, StartedTreatmentDate, WithdrawnDate
+
+@HDR.EventGroup Properties:
+ID, Name, Label, RepeatLabel, SeqNbr, Type, ExternalID
+
+@HDR.Event Properties:
+ID, Name, Label, LastModifiedDate, EventDateLastModifiedDate, Date, Status, Frozen, FrozenDate, Locked, LockedDate, Signed, SDV, DMR, OID, Dynamic, EventType, ChangeReason, PlannedDate, ExternalID, OpenQuery, AnsweredQuery, ClosedQuery, Version, VisitMethod, WindowStatus, DaysOutsideWindow, ExpectedForms, FormEntryOverdue
+
+INDEXED HEADER ATTRIBUTES (for performance optimization):
+- @HDR.Subject.ID
+- @HDR.Event.Name
+- @HDR.Site.Name
+- @HDR.Event.ID
+- @HDR.Subject.Name
+- @HDR.Site.Number
+
+----------------------------------------------------------------------
+FORM & ITEM GROUP PROPERTIES
+----------------------------------------------------------------------
+
+@Form Properties:
+Name, Label, DataSource, SeqNbr, Status, ILB, ILBReason, SDV, DMR, Frozen, Locked, SDVDate, DMRDate, FrozenDate, LockedDate, LinkCreatedDate, LinkId, Signed, SignatureDate, CreatedDate, SubmissionDate, SubmissionCount, LastModifiedDate, Version, ID, ExternalID
+
+@ItemGroup Properties:
+Name, SeqNbr
+
+INDEXED FORM ATTRIBUTES:
+- @Form.ID
+- @Form.Subject.ID
+- @Form.Subject.Name
+- @Form.Event.ID
+- @Form.Event.Name
+
+----------------------------------------------------------------------
+FORM LINK ITEMS (@FormLink)
+----------------------------------------------------------------------
+
+Access linked form items using @FormLink notation:
+    @FormLink.<FormLink-Name>.<Item-Name>
+    @FormLink.<FormLink-Name>.<ItemGroup-Name>.<Item-Name>
+    @FormLink.<ItemGroup-Name-FormLink>.<FormLink-Name>.<ItemGroup-Name>.<Item-Name>
+
+Example:
+    select @HDR.Subject.Name, AETERM, AESTDAT, AEONGO,
+           @FormLink.ae_to_cm.CMTRT, @FormLink.ae_to_cm.CMSTDAT,
+           @FormLink.ae_to_cm.CMONGO, @FormLink.ae_to_cm.CMENDAT,
+           @FormLink.ae_to_mh.MHTERM, @FormLink.ae_to_mh.MHSTDAT,
+           @FormLink.ae_to_mh.MHONGO, @FormLink.ae_to_mh.MHENDAT
+    from `EDC`.`AE`
+    where @Form.Status = 'submitted__v' or @HDR.Event.Status IN ('did_not_occur__v')
+
+Supported CQL Features with FormLink:
+- UNION and UNION ALL
+- On Subject ALIGN and UNALIGN
+- Subqueries
+- UNPIVOT
+
+----------------------------------------------------------------------
+PROTOCOL DEVIATION PROPERTIES (@PD)
+----------------------------------------------------------------------
+
+Access via @PD notation. Query using: FROM @PD
+Restriction: Cannot join Protocol Deviation data to clinical form data. Protocol deviation data is implicitly joined to HDR fields.
+
+Example: SELECT @PD.ID FROM @PD WHERE @PD.Status = 'Closed'
+
+Available Properties:
+ID, Summary, DeviationDate, IdentifiedDate, Category.Name, Category.Label, Subcategory.Name, Subcategory.Label, Severity.Name, Severity.Label, Description, Status, Resolution, Rule, Source, Form.Label, Form.Name, Form.ExternalID, Form.SeqNbr, ItemGroup.Label, ItemGroup.Name, ItemGroup.ExternalID, ItemGroup.SeqNbr, Item.Label, Item.Name, Item.ExternalID, CreatedDate, CreatedBy, LastModifiedBy, UserModifiedDate, UserModifiedBy, ChangeReason, InactivatedBySystem, LastInactivatedDate, OriginSystem, OriginID, OriginName
+
+----------------------------------------------------------------------
+QUERY PROPERTIES (@QRY)
+----------------------------------------------------------------------
+
+@QRY Properties:
+| Property          | Description                                                    |
+|-------------------|----------------------------------------------------------------|
+| ID                | Autogenerated query identifier                                 |
+| Age               | Days since query opened                                        |
+| Name              | Query name (VV#####)                                           |
+| Status            | Open, Answered, or Closed                                      |
+| Category          | Manual or System-generated                                     |
+| FirstMessage      | Initial query message                                          |
+| LatestMessage     | Most recent query message                                      |
+| CreatedDate       | Query creation date/time                                       |
+| CreatedBy         | Creating user username                                         |
+| LastModifiedDate  | Last modification date/time                                    |
+| LastModifiedBy    | Last modifying user username                                   |
+| OriginSystem      | Source system name (returns "CDB" for checks)                  |
+| OriginName        | Listing name where query opened                                |
+| OriginID          | Listing ID where query opened                                  |
+| OriginUser        | Source system user                                             |
+| OpenToReply       | Days between creation and first response                       |
+| RuleDef           | Rule ID for system-generated queries                           |
+| Team              | Query Team name                                                |
+| TriggerID         | Custom trigger ID                                              |
+| CausedDataChange  | Whether data changed after creation                            |
+| RowExternalID     | Row External ID from import                                    |
+| ClosedByCheck     | "1" if auto-closed by check, "0" if manual or open            |
+| OpenToClose       | Time elapsed from open to close                                |
+| SiteCountry       | Study Country of associated site                               |
+| SubjectName       | Associated subject name                                        |
+| SubjectStatus     | Subject status                                                 |
+| EventName         | Associated event name                                          |
+| EventDate         | Associated event date                                          |
+| FormName          | Associated form name (null if on event date)                   |
+| FormSource        | Query origin source (Lab, EDC, eCOA)                          |
+| ItemName          | Associated item name (null if on event date)                   |
+
+@QRYMSG Properties:
+| Property          | Description                                                    |
+|-------------------|----------------------------------------------------------------|
+| Status            | Message status (Open, Answered, Closed)                        |
+| Text              | Message text                                                   |
+| CreatedDate       | Message creation date/time                                     |
+| CreatedBy         | Creating user username                                         |
+| OriginSystem      | Source system                                                  |
+| OriginID          | Source system ID                                               |
+| OriginUser        | Source system user                                             |
+| MessageAction     | Quick query action performed                                   |
+| MessageActionType | Type of quick action                                           |
+
+----------------------------------------------------------------------
+OBSERVATION PROPERTIES (@OBS / @OBSMSG)
+----------------------------------------------------------------------
+
+Restriction: Can only combine @OBS with @OBSMSG; cannot combine with clinical data or any other data structures.
+
+@OBS Properties:
+Status, RowExternalID, OriginSystem, OriginName, OriginID, Name, LatestMessage, LastModifiedDate, LastModifiedBy, ItemName, ID, FormSource, FormName, FirstMessage, CreatedDate, CreatedBy, Category, Assigned, Age, EventName, EventDate, SubjectStatus, SubjectName, StudyName, SiteNumber, SiteCountry
+
+@OBSMSG Properties:
+Text, Status, ID, CreatedDate, CreatedBy, Assigned, RowExternalID, Name, ItemName, FormSource, FormName, FirstMessage, Age, EventName, EventDate, SubjectStatus, SubjectName, SiteNumber, SiteCountry
+
+----------------------------------------------------------------------
+SELECTION (FROM CLAUSE)
+----------------------------------------------------------------------
+
+The FROM clause specifies form names. Default behavior joins on both Subject and Event.
+
+JOIN ON SUBJECT:
+    SELECT @HDR.Subject, creation_criteria.subject_initials,
+           creation_criteria.subject_dob, vitals.height, vitals.weight,
+           vitals.pulse__bpm_, vitals.systolic_bp__mmhg_,
+           vitals.diastolic_bp__mmhg_, vitals.temperature
+    FROM demographics, vitals ON subject
+
+Returns single row per subject with data from both forms.
+
+Known Issue: "CQL doesn't support the use of COMPACT when joining on subject."
+Result: Returns null for @HDR.EventGroup or @HDR.Event properties with ON SUBJECT.
+
+ALIGN & UNALIGN MODIFIERS:
+- UNALIGN - Default, returns data even when sequences don't align (explicitly including is optional)
+- ALIGN - Returns data only for aligned sequences
+
+----------------------------------------------------------------------
+ADVANCED JOINS
+----------------------------------------------------------------------
+
+LEFT JOIN:
+    select @Form.Subject.Name, @Form.Event.Name, AETERM, AESTDAT, CMTRT, CMSTDAT
+    from AE as ae LEFT JOIN CM as cm
+         ON ae.@Form.Subject.ID = cm.@Form.Subject.ID
+    where @Form.Status = 'submitted__v'
+
+LEFT JOIN WITH @HDR:
+    select @HDR.Subject.Name, @HDR.Site.Name, AETERM, AESTDAT, CMTRT, CMTERM
+    from @HDR LEFT JOIN AE as ae ON @HDR.Event.ID = ae.@Form.Event.ID
+              LEFT JOIN CM as cm ON @HDR.Event.ID = cm.@Form.Event.ID
+                                and ae.@Form.Subject.ID = cm.@Form.Subject.ID
+
+Supported Join Types:
+- LEFT JOIN
+- RIGHT JOIN
+- INNER JOIN
+
+Restrictions:
+- No outer joins supported.
+- Cannot join reference data to other data using advanced joins.
+
+Performance Best Practice: "Join on ID values instead of Names. Names may not be unique in the study, so they aren't indexed. This can result in performance issues."
+
+----------------------------------------------------------------------
+SUBQUERIES
+----------------------------------------------------------------------
+
+SUBQUERIES WITH IN:
+    SELECT * FROM Randomization
+    WHERE @HDR.Subject.ID IN (
+        SELECT @HDR.Subject.ID FROM Demographics
+        WHERE Creation_Criteria.Sex = 'Female'
+    )
+
+SUBQUERY JOINS:
+    SELECT * FROM
+        (
+            SELECT @HDR.Subject, Creation_Criteria.Subject_Initials,
+                   Creation_Criteria.Age_at_Screening as Screening_Age
+            FROM Demographics
+            WHERE Creation_Criteria.Sex = 'Female'
+        ) AS Female_Subjects,
+        (
+            SELECT @HDR.Subject, Creation_Criteria.Subject_Initials,
+                   Creation_Criteria.Age_at_Screening as Screening_Age
+            FROM Demographics
+            WHERE Creation_Criteria.Sex = 'Male'
+        ) AS Male_Subjects
+    WHERE Female_Subjects.Screening_Age = Male_Subjects.Screening_Age
+
+SUBQUERIES IN FUNCTIONS:
+    SELECT @HDR.Subject, Body_Temperature,
+    IF (IFNULL(Body_Temperature,0) < (SELECT AVG(Body_Temperature) FROM Vitals),
+        'Below Avg', 'Acceptable') AS CompTemp
+    FROM Vitals
+
+CORRELATED SUBQUERIES:
+    SELECT * FROM Demographics
+    WHERE Age_at_Screening > (
+        SELECT AVG(Age_at_Screening) FROM Demographics
+    )
+
+----------------------------------------------------------------------
+FILTER (WHERE CLAUSE)
+----------------------------------------------------------------------
+
+Operators and functions for filtering:
+| Operator           | Definition                              |
+|--------------------|-----------------------------------------|
+| AND                | Logical AND                             |
+| OR                 | Logical OR                              |
+| =                  | Equals                                  |
+| !=                 | Does not equal                          |
+| >                  | Greater than                            |
+| <                  | Less than                               |
+| >=                 | Greater than or equal to                |
+| <=                 | Less than or equal to                   |
+| IS                 | Tests against boolean condition         |
+| IS NOT             | Tests against boolean condition         |
+| IS NULL            | Tests for NULL                          |
+| IS NOT NULL        | Tests for non-NULL                      |
+| IN()               | Value within defined set                |
+| NOT IN()           | Value not within defined set            |
+| BETWEEN...AND...   | Value within range                      |
+| CONTAINS           | Value contained within                  |
+| DOES NOT CONTAIN   | Value not contained within              |
+
+Tip: "Core listings return all Forms in the Submitted status. You can edit the WHERE clause to return forms in both the Submitted and In Progress Post Submit statuses. Use the following CQL: WHERE @Form.Status in ('submitted__v', 'in_progress_post_submit__v')."
+
+WHERE Constraint: WHERE "isn't supported for use with aggregate functions"; use HAVING instead when aggregating.
+
+----------------------------------------------------------------------
+ORDER (ORDER BY CLAUSE)
+----------------------------------------------------------------------
+
+    SELECT @HDR *
+    ORDER BY @HDR.Subject.Name ASC, ETHNICITY
+
+Known Issue: "Workbench doesn't support the use of ORDER BY for any data items within a repeating item group."
+
+----------------------------------------------------------------------
+COMMENTS
+----------------------------------------------------------------------
+
+    SELECT @HDR, * from EDC.adverse_events
+    WHERE @Form.Status = 'submitted__v' or @HDR.Event.Status IN ('did_not_occur__v')
+    -- comment text
+
+----------------------------------------------------------------------
+DESCRIBE KEYWORD
+----------------------------------------------------------------------
+
+Returns details about schema. Supported Elements: HEADER, FORM, ITEMGROUP, ITEM, REFERENCE
+
+DESCRIBE Form Example:
+    DESCRIBE Form VITALS
+Returns all items with Name and DataType on the form.
+
+----------------------------------------------------------------------
+SHOW KEYWORD
+----------------------------------------------------------------------
+
+SHOW STUDIES: Returns list of studies within current vault.
+SHOW EVENTGROUPS: Returns event groups within current study.
+SHOW EVENTS: Returns events within current study.
+SHOW FORMS: Returns forms within current study.
+SHOW CODELIST <DATAITEM>: Returns codelist items (must provide codelist-type data item name).
+SHOW Views: Returns views within study.
+SHOW Reference: Returns reference objects within study.
+
+----------------------------------------------------------------------
+SYSTEM LISTINGS (CALL)
+----------------------------------------------------------------------
+
+    CALL Sys_Sites
+    CALL Sys_Subjects
+    CALL Sys_Events
+    CALL Sys_Forms
+    CALL Sys_ILB
+    CALL Sys_Links
+    CALL Sys_PD
+
+----------------------------------------------------------------------
+DATA AGGREGATION
+----------------------------------------------------------------------
+
+AGGREGATE FUNCTIONS:
+| Function       | Definition                         |
+|----------------|------------------------------------|
+| AVG()          | Average value                      |
+| COUNT()        | Row count                          |
+| MAX()          | Maximum value                      |
+| MIN()          | Minimum value                      |
+| SUM()          | Sum value                          |
+| STDDEV_POP()   | Population standard deviation      |
+| STDDEV_SAMP()  | Sample standard deviation          |
+| VAR_POP()      | Population variance                |
+| VAR_SAMP()     | Sample variance                    |
+
+GROUP BY and HAVING:
+    SELECT COUNT(@HDR.Subject.Name), @HDR.Site.Number
+    FROM EDC.demographics
+    GROUP BY @HDR.Site.Number
+    HAVING COUNT(@HDR.Subject.Name) > 100
+
+"To use HAVING, your CQL projection must have at least one aggregate function."
+
+----------------------------------------------------------------------
+WIDE VS. COMPACT FORMAT
+----------------------------------------------------------------------
+
+WIDE FORMAT (Default): Every data item in its own column for each form/item group collected in.
+
+COMPACT FORMAT:
+    SELECT COMPACT @HDR, Creation_Criteria.*
+    FROM Demographics
+Single column per data item regardless of form/item group origin.
+
+----------------------------------------------------------------------
+CLINICAL FUNCTIONS (Complete List)
+----------------------------------------------------------------------
+
+DESCRIPTION(DATAITEM) - Returns description from Item Definition.
+DMR(DATAITEM) - Returns true if data management reviewed, false otherwise.
+FormEvents(Form1,Form2) - Returns all event names related to specified form(s).
+FROZEN(DATAITEM) - Returns true/false based on freeze status.
+HELPTEXT(DATAITEM) - Returns help text from Item Definition.
+HINTLABEL(DATAITEM) - Returns Hint Label from Item Definition.
+ILB(DATAITEM) - Returns true/false based on "Intentionally Left Blank" status.
+ILBREASON(DATAITEM) - Returns Change Reason for items marked intentionally left blank.
+LABEL(DATAITEM,['locale']) - Returns label with optional localization.
+CODELABEL(DATAITEM) - Returns Codelist Item Label for codelist-type items.
+LASTMODIFIEDDATE(DATAITEM) - Returns data item modification date.
+LOCKED(DATAITEM) - Returns true/false based on lock status.
+SDV(DATAITEM) - Returns true if source data verified, false otherwise.
+SIGNED(DATAITEM) - Returns true/false based on signature status.
+STATUS(DATAITEM) - Returns data item or form status.
+UOM(DATAITEM) - Returns Unit of Measure.
+UOMTRANSLATED(DATAITEM) - Returns Unit of Measure in default unit.
+TRANSLATED(DATAITEM) - Returns value converted to default unit.
+FILL(DATAITEM) - Returns specified fill value for non-repeating item group cells. Only available for use in the projection.
+FormName(Item), FormSeqNbr(Item), ItemGroupName(Item), ItemGroupSeqNbr(Item) - Returns form and item group names/sequence numbers.
+Query(DATAITEM, [filter]) - Returns true/false based on query existence; optional status filter (Open, Closed, Answered).
+
+----------------------------------------------------------------------
+LABS FUNCTIONS
+----------------------------------------------------------------------
+
+SpecimenType(LBTEST) - Returns Specimen Type for analyte.
+TestingMethod(LBTEST) - Returns Testing Method for analyte.
+LOINCCode(LBTEST) - Returns LOINC Code for analyte.
+AnalyteCode(LBTEST) - Returns SDTM Name for analyte.
+LabLocTitle(LBLOC) - Returns Lab Location Title (LBLOC returns only Lab ID).
+OverrideReason(LBOVRDNRLO/LBOVRDNRHI) - Returns Override Reason when site user provides Normal Override.
+LabModifier(LabItem) - Returns lab modifier: LT, LTE, GT, or GTE (or null if no modifier).
+
+----------------------------------------------------------------------
+CODING FUNCTIONS
+----------------------------------------------------------------------
+
+Restriction: "If you use these functions on a Form that isn't configured to use Veeva Coder, CQL will return an error."
+
+CODEDTERM(Item, 'TermLevel') - Returns Coded Term. MedDRA: Primary Path, LLT, PT, HLT, HLGT, SOC. WHODrug: Drug Name, Preferred Name, ATC4, ATC3, ATC2, ATC1.
+CODEDCODE(Item, 'CodeLevel') - Returns Coded Code. MedDRA: LLTCD, PTCD, HLTCD, HLGTCD, SOCCD. WHODrug: DrugCD, PreferredCD, ATC4CD, ATC3CD, ATC2CD, ATC1CD.
+CODEDDICTREL(Item) - Returns coded dictionary release version.
+CODEDSTATUS(item) - Returns Coding Status of item.
+CODEDBY(item) - Returns user ID of coder.
+LASTCODED(item) - Returns Last Coded Date.
+
+----------------------------------------------------------------------
+REFERENCE OBJECTS, FLOW CONTROL, STRING, DATE/TIME FUNCTIONS
+----------------------------------------------------------------------
+
+KEYMATCH(form_name, reference_object_name) - Returns true if related_item matches related_key.
+IF(<Expression>, <Return_Value_True>,<Return_Value_False>) - Conditional expression.
+CASE WHEN(<Expression>) THEN '<Return_Value>' ELSE '<Return_Value>' END - Multi-condition expression.
+IFNULL(DATAITEM,<Return_Value>) - Null handling.
+CONCAT, CONCAT_WS, GROUP_CONCAT, COALESCE, LENGTH, TRIM, LTRIM, RTRIM, UPPER, LOWER, LEFT, RIGHT, MID, REGEXP, REPLACE, SUBSTR - String functions.
+DATE, ADDDATE, SUBDATE, TIMESTAMPDIFF, DATEDIFF, DATE_FORMAT, SiteNormalizedDate, RawDate, SDTMDateFormat, STR_TO_DATE, CURDATE, NOW, YEAR, MONTH, WEEK, DAY, HOUR, MINUTE, SECOND, LAST_DAY - Date/time functions.
+Unknown(Date) - Returns unknown parts (M, D, H) or COMPLETE.
+UnknownImpute(Item, 'day type', 'month type', 'time type') - Day: FIRST/LAST/MID DAY. Month: FIRST/LAST/MID MONTH. Time: FIRST/LAST/MID HOUR.
+CAST(item AS data_type) - Available Types: Binary, CHAR, DATE, DATETIME, TIME, DECIMAL, SIGNED, UNSIGNED.
+FIELD(DATAITEM, values) - Custom ordering function.
+UNION - Combines multiple SELECT results. "CQL limits UNION operations to 4000."
+UNPIVOT - Transforms columns to rows. Restrictions: No @HDR in UnPivot, no unpivoted Items in WHERE/GROUP BY/ORDER BY, no cell highlighting, no subquery/union nesting, no @Form/@ItemGroup within UnPivot.
+
+----------------------------------------------------------------------
+ADDITIONAL SUPPORTED SQL FUNCTIONS
+----------------------------------------------------------------------
+
+ABS, ACOS, ADDTIME, ASCII, ASIN, ATAN, ATAN2, BIN, BINARY, BIT_AND, BIT_COUNT, BIT_LENGTH, BIT_OR, BIT_XOR, CEIL, CEILING, CHAR, CHAR_LENGTH, CHARACTER_LENGTH, CHARSET, COERCIBILITY, COLLATION, CONV, CONVERT_TZ, COS, COT, COUNT(DISTINCT), CURRENT_DATE, CURRENT_TIME, CURRENT_TIMESTAMP, CURTIME, DATE_ADD, DATE_SUB, DAYNAME, DAYOFMONTH, DAYOFWEEK, DAYOFYEAR, DEGREES, ELT, EXP, EXPORT_SET, EXTRACT, FIND_IN_SET, FLOOR, FORMAT, FOUND_ROWS, FROM_BASE64, FROM_DAYS, FROM_UNIXTIME, GET_FORMAT, GREATEST, HEX, INSERT, INSTR, INTERVAL, ISNULL, LCASE, LEAST, LN, LOCALTIME, LOCALTIMESTAMP, LOCATE, LOG, LOG10, LOG2, LPAD, MAKE_SET, MAKEDATE, MAKETIME, MICROSECOND, MOD, MONTHNAME, NAME_CONST, NULLIF, OCT, OCTET_LENGTH, ORD, PERIOD_ADD, PERIOD_DIFF, PI, POSITION, POW, POWER, QUARTER, QUOTE, RADIANS, RAND, RANDOM_BYTES, REPEAT, REVERSE, ROUND, ROW_COUNT, RPAD, SEC_TO_TIME, SIGN, SIN, SPACE, SQRT, STD, STDDEV, STRCMP, SUBSTRING, SUBSTRING_INDEX, SUBTIME, SYSDATE, TAN, TIME, TIME_FORMAT, TIME_TO_SEC, TIMEDIFF, TIMESTAMP, TIMESTAMPADD, TO_BASE64, TO_DAYS, TO_SECONDS, TRUNCATE, UCASE, UNHEX, UNIX_TIMESTAMP, UTC_DATE, UTC_TIME, UTC_TIMESTAMP, UUID, UUID_SHORT
+
+=== END PAGE: Clinical Query Language (CQL) Reference ===
+
+
+================================================================================
+=== PAGE: CDB Icon Reference ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/icon-reference/
+
+OVERVIEW
+--------
+The tables below detail cell highlights, decorations, status, function, and navigation icons displayed in CDB Workbench.
+
+GENERAL ICONS:
+| Search | Allows you to search across all entries, depending on where you are in the application |
+| Show More | allows you to switch applications (for example, switching between EDC and Workbench) |
+| Navigation Drawer | Allows you to switch between pages, such as Studies, Listings, and Queries |
+| Star Outline | Opens the Favorites menu |
+| Question | Navigates to the Veeva Clinical Data Help Site |
+| Profile | Displays logged in profile information and allows you to sign out |
+| Add | opens the Listing Builder menu |
+| Info | Opens either a tooltip with more information or navigates to a resource |
+| Listing Defined Query | Indicates that the listing has a Listing Defined Query configured |
+
+CELL HIGHLIGHTING:
+| Solid Gray | Solid gray cells indicate that the visit did not occur or the form is not complete |
+| Solid Yellow | Solid yellow cells indicate where data was not entered or an overdue visit |
+| Gray with Stripes | Gray cells with stripes indicate that a field was Intentionally Left Blank (ILB) |
+| Dashes | Any fields with dashes indicates that the field is not applicable |
+
+CDB QUERY STATUS:
+| Query | Indicates an open query that has not been addressed |
+| Answer Query | Indicates a query that has been addressed and ready to be viewed and closed |
+| Closed Query | Indicates a closed query that requires no further action or discussion |
+| Calendar Query | Indicates a query on an Event Date |
+
+CELL DETAILS PANEL:
+| Subject | The automatically generated EDC subject ID |
+| Event | The EDC event name and date |
+| Item | The EDC item name |
+| SDV | Indicates a status of SDV |
+| DMR | Indicates a status of DMR |
+| Signed | Indicates a status of signed |
+| Frozen | Indicates a status of frozen |
+| Unlocked | Indicates a status of unlocked |
+| Locked | Indicates a status of locked |
+| Source Link | Opens a source link to review the form in EDC |
+
+LISTINGS:
+| Filter | Displays the filtering and sorting menu |
+| Ascending | Appears after clicking the Filter icon and applies an ascending sort order |
+| Descending | Appears after clicking the Filter icon and applies a descending sort order |
+| Star Filled | Indicates a favorited listing |
+| Delta (Change) | Appears next to a row's review status to indicate that the data in that row has changed |
+| Invalid | Indicates an invalid listing |
+| View | Indicates a restricted listing |
+
+OBSERVATIONS:
+| Open | Indicates an Open observation that has not been addressed |
+| Pending | Indicates a Pending observation |
+| Open and Pending | Indicates an Open and Pending observation occurring when a row has at least one of each |
+
+IMPORTS:
+| Third Party Data | Indicates a third-party data import |
+| Upload | opens the CDB Package Loader |
+
+EXPORTS:
+| Clock | Indicates that the specific definition has scheduled exports set up |
+| View Issue Log | Allows you to view a list of errors if the export package generation fails |
+
+STUDIES:
+| Deployment | Indicates that deployment is enabled |
+| Copy | Indicates that cloning is enabled |
+| Query Details | Hovering over this icon provides information regarding user listing access |
+| Protocol Deviation | There is least one Protocol Deviation on the Subject, Event, Form, or Item |
+| Locked | Indicates that the Study is locked |
+
+=== END PAGE: CDB Icon Reference ===
+
+
+================================================================================
+=== PAGE: Comparing Export Methods ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/export-methods/
+
+OVERVIEW
+--------
+This reference page outlines distinctions between three export methods: Study Data Extract (SDE), Study File Format (SFF), and CDB Raw Export Type.
+
+EXPORT METHOD DESCRIPTIONS:
+
+Study File Format (SFF) API:
+- A self-describing API that has the ability to extract full and incremental study data.
+- Includes manifest.json with schema information.
+- Available for EDC and CDB customers.
+- Offers Full Data and Incremental Data retrieval modes.
+
+Study Data Extract (SDE):
+- Contains full study and design data via scheduled or on-demand jobs.
+- Supports CSV, SAS, and XPT formats.
+- Limited customization available.
+- Can deliver to FTP or AWS S3.
+
+CDB Raw Export:
+- An export that contains listings and transforms listings into a standardized format.
+- Includes clinical and operational data by default.
+- Supports custom listings, queries, observations, and protocol deviations.
+- Offers CSV and SAS formats.
+
+CORE DIFFERENCES:
+- Use Cases: SFF targets integrations/analytics; SDE for complete study data; CDB Raw Export for EDC + third-party data.
+- Delivery: SFF uses API; SDE and CDB Raw Export are scheduled jobs with external delivery.
+- Customization: SFF none; SDE limited; CDB Raw Export extensive.
+- Versioning: SDE and SFF maintain versions; CDB Raw Export detects changes requiring manual acceptance.
+
+OPERATIONAL DATA FILES:
+- SFF (9 files): SYS_EVENTS, SYS_FORMS, SYS_SUBJECTS, QUERIES, QUERY_MSGS, SYS_ILB, SYS_LINKS, SYS_SITES, SYS_PD
+- SDE (17 files): SYS_EVT, SYS_FORM, SYS_SUB, SYS_Q, SYS_QT, SYS_ILB, SYS_LINKS, SYS_SITE, SYS_ASM, SYS_ASMR, SYS_ANALYTES, SYS_LABLOC, SYS_LABRANGES, SYS_PD, SYS_RAND, SYS_SAFC, SYS_SAFM
+- CDB Raw Export (7 files): Sys_Events, Sys_Forms, Sys_ILB, Sys_Links, Sys_PD, Sys_Sites, Sys_Subjects
+
+REFERENCE DATA FILES (SFF Only):
+- LABELS (Full SFF only): Labels exported in this file.
+- OVERRIDE_LABELS (Full SFF only): Display Override Labels if configured in EDC Studio.
+- LOCAL_LAB_UNITS (Full and Incremental SFF): Units from EDC Local Labs Module.
+- LOCAL_LAB_CODELISTS (Full and Incremental SFF): Codelists from EDC Local Labs Module.
+- DELETES (Incremental SFF only): Tracks deleted data at row level.
+
+NOTE: Full comparison tables for header columns, MedDRA coding, WHO Drug coding, Local Labs data, and all operational data files (SYS_FORM, SYS_EVT, SYS_SUB, SYS_Q, SYS_QT, SYS_PD, SYS_ILB, SYS_LINKS) across all three export methods are available in the comprehensive version of this knowledge base. Each table compares column names side-by-side for SDE, SFF, and CDB Raw Export.
+
+=== END PAGE: Comparing Export Methods ===
+
+
+================================================================================
+=== PAGE: Study File Format API ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/study-file-format/
+
+OVERVIEW
+--------
+The Study File Format (SFF) represents a standardized method of exporting clinical data from Veeva EDC and CDB systems. It operates through the Study File Format API and delivers a single ZIP package that includes two main parts: the Study Data and the Study Definition. SFF serves purposes including reporting on clinical and operational data and for integrating with other systems. The package encompasses a manifest file and CSVs that provide clinical, operational, and reference data, with the manifest detailing the relationship between the Study Definition and the Study Data.
+
+EXTRACTION TYPES
+----------------
+Full Extraction: Available every 24 hours at 12:00 PM UTC. Full SFF extractions contain the entire dataset, from the start of data collection up to the latest SFF full extraction run.
+
+Incremental Extraction: Available every 15 minutes. When there are no changes between the last extract and the current extract, the file will be generated as a blank file with column headers only.
+
+Users can specify full or incremental when using the List Packages endpoint.
+
+ENABLEMENT
+----------
+The CDB license includes both full and incremental SFF packages. Users enable full packages in EDC Tools > Study Settings. Contact Veeva Support to enable incremental packages.
+
+VERSIONING
+----------
+SFF uses separate versioning for its API and packages. We maintain two active API versions and two active package versions. The organization only creates a new version when there are schema changes that could break existing integrations.
+
+Important limitation: SFF does not support OpenEDC studies. It does support third party studies with existing EDC data.
+
+PREREQUISITES & PERMISSIONS
+----------------------------
+Users with the standard CDMS Super User study role can perform the actions described below by default.
+
+| Type                    | Permission Label                  | Description                                                                                                                           |
+|-------------------------|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Functional Permission   | Study File Format API Access      | Ability to access and use the Study File Format API. Provides API Access and Restricted Data Access by default.                       |
+| Functional Permission   | Workbench Tab                     | Ability to access and use the Data Workbench application. Only required when using SFF API in a Workbench study with incremental exporting. |
+
+ENABLING STUDY FILE FORMAT API
+-------------------------------
+Users can enable SFF in both production and test study environments.
+
+Steps to Enable:
+1. Navigate to Tools > EDC Tools > Study Settings for your Study
+2. Click Edit
+3. Click Yes to Enable Study File Format API
+
+CDB Incremental Import Prerequisite: CDB Incremental Import is a prerequisite for CDB studies. For vaults created after 24R2, incremental import is enabled. For earlier vaults, you may not have this feature enabled yet.
+
+If you're enabling SFF for the first time, wait until the first full SFF package is published and available through the API.
+
+SFF Testing Environment: Enabling SFF in a test (TST) study environment starts a 30-day period for accessing and testing the SFF API. SFF becomes disabled if 30 days pass since last package download or the user never downloads the package. If you disable SFF before the testing period expires, CDB clears the period start time. To restart, re-enable in Tools > EDC Tools > Study Settings.
+
+PACKAGE CONTENTS & ORGANIZATION
+---------------------------------
+SFF packages are in ZIP format. Inside the ZIP: a folder named "data" contains all CSV files. In the root: "manifest.json" contains the self-describing structure and Study Design information.
+
+Package File Naming: Study Name_SFF_Full/Incremental_YYYY_MM_DD_HH_MM_SS
+Example: Natevba_SFF_Incremental_2024_08_16_00_30_00
+The timestamp indicates the publication time.
+
+Duplicate Column Headers: When Item Definitions are reused on a form, SFF appends "_n" for each duplicate column (_1, _2). First column maintains original name. Deduplication is case sensitive. In the manifest, the deduplicated name shows in "name" field, original in "lookup_name" field. Package version 2.0 supports duplicate column functionality.
+
+FULL DATA EXTRACTION
+---------------------
+Available every 24 hours for situations such as:
+- Enabling SFF for a Study for the first time
+- During a new study design change or deployment
+- Replacing your data with a full refresh
+- Encountering a critical error that requires a restart
+
+The full_required field in the SFF API response indicates a full data extraction is necessary (true/false). Study design data in the manifest is always extracted as a full dataset. Labels and override labels include data from the latest study design version.
+
+INCREMENTAL DATA EXTRACTION
+-----------------------------
+Available every 15 minutes. The Deletes CSV file is included in reference data. The Row ID column is in every file except Deletes. Treat changes as Upsert (update existing or insert new). Only exception: the Deletes file tracks deleted rows.
+
+UNDERSTANDING THE MANIFEST FILE
+---------------------------------
+The manifest.json file defines Study Data file structure and includes study design. Header includes: study name, documentation URL, SFF version, extract name, creation datetime, number of files, whether incremental, study design version.
+
+Data is divided into four JSON blocks: Operational Data, Reference Data, Clinical Data, Study Design.
+
+Clinical Data Fields: Filename, Source, Form, Columns (with additional item attributes: Name, External_id, SDTM_name, Datatype, Length, Precision, Unknown, Mask, Item_type, Itemgroups, Restricted, Codelist, Unit).
+
+Datatype values: text, codelist, url, label, boolean, number, unit, date, datetime, time.
+
+Study Design (study_design) sections: Eventgroups, Events, Forms, Itemgroups, Codelists, Units, Subject_groups.
+
+Columns in manifest are not guaranteed in order but can be programmatically mapped to CSV column headers which are preserved in order.
+
+STUDY DATA FILES
+-----------------
+Clinical data headers: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, FORMNAME, FSEQ, IGSEQ, FORMSTATUS, CREATEDDT, FIRSTSUBMITDT, LASTSUBMITDT, FORMLASTMODDT, [Item Columns], ROWWRITEDT, ROWID.
+
+Data Types: Text (String), Number (Digit), Dates (YYYY-MM-DD with RAW), Datetimes (UTC with RAW), Times (HH:mm:ss), Unknowns (various formats), Booleans (True/False), Units ((item)_UOM/_TRANSLATED/_UOM_TRANSLATED), Codelists ((item)/(item)_DECODE).
+
+OPERATIONAL & SYSTEM DATASETS
+-------------------------------
+Included: SYS_EVENTS, SYS_FORMS, SYS_SUBJECTS, SYS_ILB, SYS_LINKS, SYS_SITES, SYS_PD, QUERIES, QUERY_MSGS.
+
+SYS_EVENTS: Event statuses (blank__v, submitted__v, in_progress__v, planned__v, did_not_occur__v). Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGROUPORDER, EGSEQ, EVENTNAME, EVENTORDER, EVENTDT, VISMETHOD, PLANNEDDT, OVERDUEDT, EVENTSTATUS, EVENTRESTRICTED, CHANGEREASON, EXPFORMS, FROZEN, FROZENDT, LOCKED, LOCKEDDT, SIGNED, SIGNEDDT, EVENTDTLASTMODDT, ROWWRITEDT, ROWID.
+
+SYS_FORMS: Form statuses (blank__v, submitted__v, in_progress__v, in_progress_post_submit__v). Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, FORMNAME, FSEQ, FORMSTATUS, FORMRESTRICTED, CREATEDDT, FIRSTSUBMITDT, LASTSUBMITDT, NUMSUBMITS, OVERDUEDT, CHANGEREASON, SDVOVRPLAN, SDVREQ, SDVCOMP, FIRSTSDVDT, SDVCOMPDT, SDVUSERMODDT, DMROVRPLAN, DMRREQ, DMRCOMP, FIRSTDMRDT, DMRCOMPDT, DMRUSERMODDT, FROZEN, FROZENDT, LOCKED, LOCKEDDT, SIGNED, SIGNEDDT, ILB, ILBREASON, FORMLASTMODBY, FORMLASTMODDT, ROWWRITEDT, ROWID.
+
+SYS_SUBJECTS: Columns: CASEBOOKVER, STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, SUBSTATUS, SUBRESTRICTED, SDVPLAN, DMRPLAN, FROZEN, LOCKED, SIGNED, LATESTARM, LATESTCOHORT, LATESTSUBSTUDY, CNSNTDT, SCRDDT, SCRFAILDT, ENRDDT, RDMDDT, STARTTRTDT, ENDTRTDT, WTHDRWNDT, STARTFLLWUPDT, LOSTFLLWUPDT, CMPLTDT, SUBLASTMODBY, SUBLASTMODDT, ROWWRITEDT, ROWID.
+
+SYS_ILB: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, FORMNAME, FSEQ, IGROUPNAME, IGSEQ, ITEMNAME, ILBREASON, ROWWRITEDT, ROWID.
+
+SYS_LINKS: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, FORMNAME, FSEQ, LINKID, LINKCREATEDBY, LINKCREATEDDT, ROWWRITEDT, ROWID.
+
+SYS_SITES: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SITENAME, SITEPI, SITESTATUS, SITETIMEZONE, ROWWRITEDT, ROWID.
+
+SYS_PD: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, FORMNAME, FSEQ, IGROUPNAME, IGSEQ, ITEMNAME, PDNAME, PDTYPE, PDSUM, PDDT, PDDTID, PDCAT, PDSUBCAT, PDSEV, PDDESC, PDSTATUS, PDRES, PDRULE, PDRESTRICTED, INACTBYSYS, LASTINACTDT, LASTREASON, PDCREATEDBY, PDCREATEDDT, USERMODBY, USERMODDT, PDLASTMODBY, PDLASTMODDT, ORIGINSYS, ORIGINID, ORIGINNAME, SYSID, SOURCE, ROWWRITEDT, ROWID.
+
+QUERIES: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, EGROUPNAME, EGSEQ, EVENTNAME, EVENTDT, EVENTSTATUS, FORMNAME, FSEQ, IGROUPNAME, IGSEQ, ITEMNAME, QUERYNAME, QUERYID, ORIGINSYS, ORIGINID, ORIGINNAME, QUERYSTATUS, QUERYTYPE, QUERYRESTRICTED, MANUALQUERY, RULEDEF, TRIGID, FIRSTQUERYMSG, QUERYTEAM, QUERYROWEXTERNALID, QUERYCREATEDBY, QUERYCREATEDDT, QUERYLASTCLOSEDDT, ROWWRITEDT, ROWID.
+
+QUERY_MSGS: Columns: STUDYNAME, SITECOUNTRY, SITENUM, SUBJID, QUERYNAME, QUERYID, QUERYMSGSTATUS, RESTRICTEDMSG, QUERYMSG, QUERYMSGBY, QUERYMSGDT, QUERYTEAM, ROWWRITEDT, ROWID.
+
+REFERENCE DATA FILES
+---------------------
+Labels: NAME, LABEL, TYPE, ROWWRITEDT, ROWID. Only available in full SFF package.
+Override Labels: SRCDEFINITION, SRCLABELTYPE, TARGETDEFINITION, TARGETLABELTYPE, TARGETOVERRIDELABEL, ROWWRITEDT, ROWID.
+Local Lab Units: UNITNAME, UNITEXTID, UNITTYPE, UNITITEMCODE, UNITITEMDECODE, UNITITEMEXTID, UNITITEMABBR, UNITITEMSTANDARD, UNITITEMCONV, ROWWRITEDT, ROWID.
+Local Lab Codelists: CODELISTNAME, CODELISTEXTID, CODELISTITEMCODE, CODELISTITEMDECODE, ROWWRITEDT, ROWID.
+
+UNDERSTANDING STUDY DESIGN CHANGES
+-------------------------------------
+When full_required is true, packages are still produced but empty (accessible for 48 hours). For incremental: true means changes stopped, wait for next full. For full: true means package can refresh data.
+
+STANDARD WORKFLOWS
+--------------------
+1. Initial Enablement: Enabling SFF through generation of first full package.
+2. Normal Operations: Full packages every 24 hours, incremental every 15 minutes.
+3. Study Design Changes: Handles new casebook versions and design modifications post-production.
+
+=== END PAGE: Study File Format API ===
+
+
+================================================================================
+=== PAGE: Tips & Best Practices for the Study File Format API ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/study-file-format-best-practices/
+
+INTRODUCTION
+------------
+This page lists tips and best practices for using the Study File Format (SFF) API.
+
+BEST PRACTICE 1: USE PROGRAMMATIC CONSUMPTION
+-----------------------------------------------
+Use code to access data from the SFF API, rather than trying to read files manually. The manifest file organizes CSV files and metadata. The Study Design section is organized separately. Item Definition data is in the Clinical Data section. The manifest is the source of truth for metadata and schema. Column headers are machine-readable. JSON attributes are not guaranteed in order - parse programmatically. The itemgroups array is the only exception (maintains order of Item Definitions within item group).
+
+BEST PRACTICE 2: EFFICIENTLY TRACK CHANGES
+---------------------------------------------
+Use the Row ID column to track changes; check the Deletes file for deleted rows. Each file includes Row ID as unique identifier. Treat each change as an Upsert. The Deletes CSV file lists rows deleted in the latest increment.
+
+BEST PRACTICE 3: MAPPING REFERENCE DATA
+------------------------------------------
+Use Labels file to link object names to labels via Type column. Use Override Labels file to identify display overrides. Five override label types: Event Group, Event, Form, Item Group, Item. Source Definition maps to Target Definition.
+
+BEST PRACTICE 4: LEVERAGE CREATED DATES
+------------------------------------------
+Process SFF packages in the order of created_date returned by the API. Filenames include published time (every 15 min incremental, every 24 hrs full). The created_date may differ from published time (e.g., created_date 00:30 UTC, published time 00:45 - system captured interval between those times).
+
+BEST PRACTICE 5: RETRIEVE FULL SFF PACKAGE FOR SETUP AND REFRESH
+-------------------------------------------------------------------
+Retrieve full package once at setup and again for complete refresh. Third party data is only available in full package.
+
+Recommended Ingestion Methods:
+- Initial Enablement: Full package at 12:00 PM UTC (data as of 6:00 AM UTC). Incremental at 12:15 PM UTC onwards.
+- Design Change: API sets full_required to True. Incremental after full contains all changes since design change ingested.
+- System Resets: Consume most recent full extraction by created_date, then incremental after that.
+- Third Party Data: Consume full package ignoring EDC source clinical form data. Reapply incremental updates from full extraction's created_date (Queries, Query Messages, Local Lab Codelists, Local Lab Units, Deletes).
+
+Note: Operational and reference files are aggregated across sources without source identifier.
+
+=== END PAGE: Tips & Best Practices for the Study File Format API ===
+
+
+================================================================================
+=== PAGE: Managing CDB Deployments ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/deployment/
+
+OVERVIEW
+--------
+The Deployments feature enables tracking changes through review, approval, and deployment phases. Deploy approved custom listings, checks, and views from TST to production. Each object has an approval log for download.
+
+FEATURE ENABLEMENT
+-------------------
+Studies before 21R3 (December 2021): manual enablement required. Studies after 21R3: automatic.
+
+PREREQUISITES & REQUIRED PERMISSIONS
+--------------------------------------
+- CDMS Super User: all actions by default
+- CDMS Lead Data Manager / CDMS Data Manager: approval workflow functions
+
+| Type                    | Permission Label     | Controls                                                                       |
+|-------------------------|----------------------|--------------------------------------------------------------------------------|
+| Standard Tab            | Workbench Tab        | Access Data Workbench application                                              |
+| Functional Permission   | Manage Deployments   | Create/manage environments, deploy from EDC Tools, manage listings/checks/views |
+| Functional Permission   | View All Listings    | View all listings                                                              |
+
+ENABLE DEPLOYMENT (21R3 & EARLIER)
+------------------------------------
+1. Log in to vault with study's TST environment
+2. Click Workbench tab
+3. From Studies page, locate the Study
+4. Hover to show Study menu
+5. Select Deployment
+6. Click Continue
+7. Select Study Instance as master set
+8. Click Enable
+
+APPROVAL STATUSES: Draft, Ready for Approval, Approved
+Note: Saving changes returns object to Draft. Recommended workflow: Draft -> Ready for Approval -> Approved. No enforced order.
+
+APPROVAL WORKFLOW STEPS
+------------------------
+Draft to Ready for Approval: Navigate > Status menu > "Ready for Approval" > Optional Reason > Save
+Ready for Approval to Approved: Navigate > Status menu > "Approved" > Optional Reason > Save
+Approved to Draft: Navigate > Status menu > "Draft" > Optional Reason > Save
+
+APPROVAL LOGS
+--------------
+CSV file: "Approval Log <Study> <Title> <DateTime>.csv"
+Columns: Vault ID, Study Name, Object ID, Type, Source, Object Name, Object Short Name, Category, Description, Objective, CQL Syntax, Created By, Created On, Last Modified By/On/In, Current Status, Transitioned By/On, Transition Comment.
+Note: Excel 32,767 char limit may truncate CQL Syntax.
+
+HOW TO DEPLOY
+--------------
+Listings/checks and views deploy separately. If deployment fails, contact Veeva Services.
+
+Deploying Listings & Checks:
+1. Navigate to Deployments tab
+2. In Approved Listings subtab, select items
+3. Optional: Select All (up to 25)
+4. Click Deploy
+5. Optional: Enter Reason
+6. Confirm Deploy
+7. Check progress in Deployment > Packages
+
+Note: CDB uses Name, Category, Source to identify unique Listing. Changes create new listing; old must be deleted in production.
+
+Deploying Views: Same steps via Approved Views subtab.
+
+DEPLOYMENT PACKAGES
+---------------------
+Statuses: Queued, In Progress, Deployed, Error
+
+To Download: Navigate > Packages > Package menu > "Download Package" > Download from toast notification.
+
+BEST PRACTICES
+---------------
+- Download object summary logs for each TST instance before enabling deployment
+- Download object summary log in production before deploying
+- Changes to CQL for Review Listing clear all review progress; download CSV first
+
+=== END PAGE: Managing CDB Deployments ===
+
+
+================================================================================
+=== PAGE: Cloning Objects from Another Study ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/clone-from-study/
+
+OVERVIEW
+--------
+Clone listings, checks, and views from one TST study to another TST study to save time and promote design consistency.
+
+PREREQUISITES & REQUIRED PERMISSIONS
+--------------------------------------
+Required roles: CDMS Lead Data Manager or CDMS Data Manager. Custom roles need:
+
+| Type                    | Permission Label | Controls                                    |
+|-------------------------|------------------|---------------------------------------------|
+| Standard Tab            | Workbench Tab    | Access Data Workbench application            |
+| Functional Permission   | CDB Tools        | Access CDB Tools area of Workbench           |
+
+ENABLE CLONING FOR A STUDY
+----------------------------
+TST Studies Only. The cloning feature is only available between TST (TEST) studies.
+
+Steps:
+1. Navigate to Admin area for your study
+2. From Admin menu, select Set Clone Property
+3. Select Clone Enabled checkbox
+4. Click Save
+
+CREATE A CLONE PACKAGE
+------------------------
+1. Navigate to Tools > Clone Packages for target Study
+2. Click Clone from Study
+3. Select source study in "Select from"
+4. Drag and drop Listings, Checks, and Views from Source to Target
+5. Click Submit (validates compatibility)
+
+REVIEW & IMPORT A CLONE PACKAGE
+----------------------------------
+Resolution methods for duplicates: Enter new Name, Remove object, Replace duplicate target.
+
+Steps:
+1. Navigate to Tools > Clone Packages > Ready for Review
+2. Click package Name
+3. Optional: Download validation summary CSV
+4. Address incompatibilities (new Name, Replace target, Remove)
+5. Click Import Clone
+
+Objects imported into Draft status. Run through review workflow and deploy to production.
+Note: To modify incompatible review listing, first disable reviews from that listing.
+
+=== END PAGE: Cloning Objects from Another Study ===
+
+
+================================================================================
+=== PAGE: CDB Administration ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/cdb-administration/
+
+OVERVIEW
+--------
+Perform study-level administration tasks from the Admin area of CDB Workbench.
+
+PROGRESS REPORTS
+-----------------
+Schedule recurring delivery of progress reports to designated email addresses containing study review progress information.
+
+LOG FILES
+----------
+Download Object Summary and Deletion Log from Admin area. These log files are only available from Admin.
+
+ENABLE CLONING FOR A STUDY
+----------------------------
+TST Studies Only. Must enable cloning before cloning.
+Steps:
+1. Navigate to Admin area
+2. From Admin menu, select Set Clone Property
+3. Select Clone Enabled checkbox
+4. Click Save
+
+CONTROL USER ACCESS BY SOURCE
+-------------------------------
+Define data provider access to third party sources for answering queries from CDB > Admin > Users. Data providers access select listings to answer queries for their specific data source.
+
+SOURCE NOTIFICATIONS
+---------------------
+By default, Workbench notifies the import-initiating user (for success/failure and reprocessing changes). Organizations can select specific users to receive notifications for a given Source.
+
+EXPORT NOTIFICATIONS
+---------------------
+Users can receive notifications about export packages (e.g., package fails to generate, delivery to FTP fails). Add users as subscribers to different statuses.
+
+=== END PAGE: CDB Administration ===
+
+
+================================================================================
+=== PAGE: Managing Query & Listing Access by Source ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/source-users/
+
+OVERVIEW
+--------
+Define data provider access to third party sources for answering queries from CDB > Admin > Users. Clinical DataBase (CDB) is only available to CDB license holders.
+
+PREREQUISITES & REQUIRED PERMISSIONS
+--------------------------------------
+Vault Owners, CDMS User Administrator, or CDMS Super User can perform actions by default. Custom roles need:
+
+| Type                    | Permission Label | Controls                    |
+|-------------------------|------------------|-----------------------------|
+| Standard Tab            | Workbench Tab    | Access Data Workbench       |
+| Functional Permission   | View Admin       | Access the Admin page       |
+
+Restricted Data Access permission required if study contains restricted data.
+
+ACCESS LEVELS
+--------------
+CDB Data Provider role grants: View Selected Listings, View Selected Query Listings, Answer 3rd Party Queries. Users with View All Listings / View All CDB Query Listings can view across sources.
+
+Listing Types:
+- Core Data Listings: All Core Listings (one per Form, created during import)
+- Custom Listings: All public Custom Listings
+- Core Query Listings: All core Query Listings (Closed Queries, Outstanding Queries, Query Messages)
+
+DATA PROVIDER ACCESS
+---------------------
+Navigation: Studies, Listings, and Queries pages in Navigation Drawer. Cannot edit source column. Filtering returns only assigned source data. Can enter comments and set query status to Answered. Cannot open or close queries.
+
+VIEWING USERS
+--------------
+Admin area opens User page by default. Columns: Name, Login, Email, Role, Access Level, Listing Types, Source Access.
+
+SORT & FILTER: By Name, Login, Email, Role.
+How to Sort: Locate column > Hover > Sort & Filter > Sort by > Ascending/Descending.
+How to Filter: Locate column > Hover > Sort & Filter > Condition > Operator > Value > OK.
+Reset: Sort & Filter menu > Clear.
+
+ASSIGN USER ACCESS
+-------------------
+1. Navigate to Admin > User
+2. Click user's row
+3. Select Sources
+4. Select Listing Types
+5. Click Save
+
+DOWNLOAD USER REPORT
+---------------------
+1. Navigate to Admin > User
+2. Admin menu > Download User Report
+3. Save and open file
+
+=== END PAGE: Managing Query & Listing Access by Source ===
+
+
+================================================================================
+=== PAGE: Source Notification Subscriptions ===
+================================================================================
+URL: https://cdmshelp.veeva.com/gr/monitors/cdb/source-notification-subscriptions/
+
+OVERVIEW
+--------
+By default, Workbench sends import notifications to the initiating user (for success/failure and reprocessing changes). Organizations can designate specific users via Admin > Source Notifications.
+
+NOTIFICATION RECIPIENTS
+-------------------------
+- The user that uploaded the package
+- All users subscribed to the Source that was uploaded
+- All users subscribed to All sources
+
+REPROCESSING CHANGES TRIGGERING NOTIFICATIONS
+-----------------------------------------------
+New data row loaded: New Subject added, New Event added, Site Number changes.
+Data row not loaded that was previously loaded: Subject removed, Event removed, Site Number changes.
+
+PREREQUISITES & REQUIRED PERMISSIONS
+--------------------------------------
+CDMS User Administrator or CDMS Super User. Custom roles need:
+
+| Type                    | Permission Label | Controls                    |
+|-------------------------|------------------|-----------------------------|
+| Standard Tab            | Workbench Tab    | Access Data Workbench       |
+| Functional Permission   | View Admin       | Access the Admin page       |
+
+Restricted Data Access required if study has restricted data.
+
+ACCESS SOURCE NOTIFICATIONS
+-----------------------------
+Navigate via Navigation Drawer or Study menu. In Admin area, click Source Notifications in header.
+
+AVAILABLE SOURCES
+------------------
+Default: All and EDC. Subscribing to All = notifications for all Sources. New Sources appear after successful import.
+
+VIEW SUBSCRIBED USERS
+-----------------------
+1. Navigate to Source Notifications
+2. Locate Source
+3. Click View More (hovercard shows emails)
+4. Click elsewhere to close
+
+ADD A USER SUBSCRIPTION
+-------------------------
+Limit: Up to twenty (20) users per Source.
+1. Navigate to Source Notifications
+2. Locate Source
+3. Click Add/Edit
+4. Enter user's Email (not Vault user name)
+5. Click Add or press Enter
+6. Click elsewhere to close
+
+ERROR MESSAGES
+---------------
+"Failed to subscribe: invalid email '[email]'" - Invalid format. Use address@domain.com.
+"Failed to subscribe: email already subscribed '[email]'" - Already subscribed.
+
+REMOVE A USER SUBSCRIPTION
+-----------------------------
+1. Navigate to Source Notifications
+2. Locate Source
+3. Click Add/Edit
+4. Locate user's Email
+5. Click Remove
+6. Click elsewhere to close
+
+EDIT SOURCE NOTIFICATIONS
+---------------------------
+Two types: Import Status and Change Approval. In Edit Subscriptions dialog, opt for one or both notification types, or Delete.
+
+Steps:
+1. Navigate to Source Notifications
+2. Locate Source
+3. Click Add/Edit
+4. Select: Import Status / Change Approval / Delete
+5. Close dialog to save
+
+=== END PAGE: Source Notification Subscriptions ===
